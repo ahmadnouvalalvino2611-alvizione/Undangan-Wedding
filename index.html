@@ -1,17 +1,20 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="jv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#352219">
   <title>Pawiwahan Sekar &amp; Bagas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="undangan.css">
 </head>
 <body class="sampul">
   <main>
     <section class="cover" aria-labelledby="judul">
       <div class="frame">
-                <svg class="kayon" viewBox="0 0 160 220" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg class="kayon" viewBox="0 0 160 220" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="prada" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aa7533"/><stop offset=".45" stop-color="#f3d993"/><stop offset="1" stop-color="#ad803e"/></linearGradient>
             <g id="sulur" stroke-linecap="round">
@@ -28,15 +31,23 @@
           </g>
         </svg>
         <div class="cover-letter">
-        <p class="label" lang="jv">Serat Ulem Pawiwahan</p>
-        <h1 id="judul">Sekar <i>&amp;</i> Bagas</h1>
-        <p class="date">Ahad, 20 Juni 2027</p>
-        <p class="city">Kotagede, Yogyakarta</p>
-        <p class="label">Katur dhumateng</p><p id="penerima">Para tamu ingkang kinurmatan</p>
-        <a class="button" href="isi-undangan.html">Bikak serat ulem <span aria-hidden="true">→</span></a>
+          <p class="label" lang="jv">Serat Ulem Pawiwahan</p>
+          <h1 id="judul">Sekar <i>&amp;</i> Bagas</h1>
+          <p class="date">Ahad, 20 Juni 2027</p>
+          <p class="city">Kotagede, Yogyakarta</p>
+          <p class="label">Katur dhumateng</p>
+          <p id="penerima">Rawuhing para tamu ingkang kinurmatan</p>
+          <a class="button" href="isi-undangan.html">Bikak serat ulem <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
   </main>
+  <script>
+    (function(){
+      var p = new URLSearchParams(location.search);
+      var to = p.get('to') || p.get('kepada');
+      if (to) { var el = document.getElementById('penerima'); if (el) el.textContent = to; }
+    })();
+  </script>
 </body>
 </html>

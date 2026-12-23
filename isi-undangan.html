@@ -1,113 +1,356 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="jv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#352219">
   <title>Pawiwahan Sekar &amp; Bagas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="undangan.css">
 </head>
 <body class="isi-undangan" id="top">
-  <header>
-    <a class="monogram" href="index.html" aria-label="Wangsul dhateng samak">S / B</a>
+  <header class="site-header">
+    <a class="monogram" href="index.html" aria-label="Wangsul dhateng samak">S &amp; B</a>
     <nav aria-label="Perangan serat ulem">
-      <a href="#mempelai">Penganten</a>
-      <a href="#acara">Adicara</a>
-      <a href="#panduan">Pitedah</a>
-      <a href="#restu">Pangestu</a>
+      <a href="#mempelai">Mempelai</a>
+      <a href="#acara">Acara</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#ucapan">Ucapan</a>
     </nav>
   </header>
+
   <main>
-    <section class="paper couple-hero" aria-labelledby="pasangan">
-      <p class="label">Pawiwahan ageng</p>
-      <figure class="hero-photo">
-        <a class="foto-utuh" href="sekar-bagas.png" aria-label="Pirsani foto: Sekar saha Bagas ngagem busana penganten Jawa"><img src="sekar-bagas.png" alt="Sekar saha Bagas ngagem busana penganten Jawa"></a>
-        <figcaption>Sekar &amp; Bagas</figcaption>
-      </figure>
-      <h1 id="pasangan">Sekar Ayuningtyas <i>&amp;</i> Bagas Pradipta</h1>
-      <p class="label"><time datetime="2027-06-20">Ahad, 20 Juni 2027</time></p>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="pasangan">
+      <div class="hero-inner">
+        <p class="eyebrow">The Wedding of</p>
+        <figure class="hero-photo">
+          <a class="foto-utuh" href="sekar-bagas.png" aria-label="Buka foto Sekar dan Bagas"><img src="sekar-bagas.png" alt="Sekar dan Bagas mengenakan busana penganten Jawa"></a>
+        </figure>
+        <h1 id="pasangan">Sekar Ayuningtyas <span class="amp">&amp;</span> Bagas Pradipta</h1>
+        <p class="hero-date"><time datetime="2027-06-20">Ahad, 20 Juni 2027</time></p>
+        <p class="hero-place">Kotagede, Yogyakarta</p>
+        <div class="scroll-hint" aria-hidden="true"><span></span></div>
+      </div>
     </section>
 
-    <section class="paper">
-      <p class="label" lang="jv">Sugeng rawuh</p>
-      <h2 class="letter-title">Serat ulem saking kula kekalih</h2>
-      <p>Kanthi bingahing manah, kula kekalih nyuwun rawuhipun panjenengan ing pahargyan pawiwahan kula. Rawuh saha pangestu panjenengan badhe dados pepenget ingkang endah tumrap kula kekalih.</p>
+    <!-- PEMBUKA / QUOTE -->
+    <section class="paper pembuka" aria-labelledby="salam">
+      <p class="eyebrow" id="salam" lang="jv">Assalamu'alaikum Wr. Wb.</p>
+      <h2 class="section-title">Sugeng Rawuh</h2>
+      <p class="lead">Rawuhing para tamu ingkang kinurmatan, kanthi rahmat lan ridho Gusti Allah SWT, kula kekalih nyuwun rawuhipun panjenengan kagem ngrawuhi pahargyan pawiwahan kula.</p>
+      <div class="ayat">
+        <p class="ayat-arab" aria-label="Ayat Ar-Rum 21">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p>
+        <p class="ayat-terjemah">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</p>
+        <p class="ayat-sumber">QS. Ar-Rum: 21</p>
+      </div>
     </section>
-    <section id="mempelai" class="paper album">
-      <p class="label" lang="jv">Sang pinanganten</p>
-      <h2>Penganten kekalih</h2>
-      <div class="portraits">
-        <figure>
-          <a class="foto-utuh" href="sekar.png" aria-label="Pirsani foto: Sekar ngagem kebaya cemeng kanthi sulaman emas saha roncen mlathi"><img src="sekar.png" alt="Sekar ngagem kebaya cemeng kanthi sulaman emas saha roncen mlathi"></a>
-          <figcaption>Sekar Ayuningtyas<small>Putri saking Bapak Wiratama saha Ibu Raras</small></figcaption>
+
+    <!-- MEMPELAI -->
+    <section id="mempelai" class="paper mempelai" aria-labelledby="judul-mempelai">
+      <p class="eyebrow" lang="jv">Sang Pinanganten</p>
+      <h2 class="section-title" id="judul-mempelai">Mempelai</h2>
+      <p class="lead">Kanthi nyuwun berkah lan ridho Allah SWT, kula badhe ngawontenaken pawiwahan putra-putri kula:</p>
+      <div class="couple-grid">
+        <figure class="person-card">
+          <a class="foto-utuh" href="sekar.png" aria-label="Buka foto Sekar"><img src="sekar.png" alt="Sekar mengenakan kebaya hitam dengan sulaman emas dan ronce melati"></a>
+          <figcaption>
+            <p class="person-role">Penganten Putri</p>
+            <h3 class="person-name">Sekar Ayuningtyas</h3>
+            <p class="person-parents">Putri saking<br><strong>Bapak Wiratama</strong><br>&amp;<br><strong>Ibu Raras</strong></p>
+          </figcaption>
         </figure>
-        <figure>
-          <a class="foto-utuh" href="bagas.png" aria-label="Pirsani foto: Bagas ngagem blangkon saha beskap cemeng kanthi sulaman emas"><img src="bagas.png" alt="Bagas ngagem blangkon saha beskap cemeng kanthi sulaman emas"></a>
-          <figcaption>Bagas Pradipta<small>Putra saking Bapak Pranata saha Ibu Wening</small></figcaption>
+        <div class="couple-sep" aria-hidden="true"><span>&amp;</span></div>
+        <figure class="person-card">
+          <a class="foto-utuh" href="bagas.png" aria-label="Buka foto Bagas"><img src="bagas.png" alt="Bagas mengenakan blangkon dan beskap hitam dengan sulaman emas"></a>
+          <figcaption>
+            <p class="person-role">Penganten Kakung</p>
+            <h3 class="person-name">Bagas Pradipta</h3>
+            <p class="person-parents">Putra saking<br><strong>Bapak Pranata</strong><br>&amp;<br><strong>Ibu Wening</strong></p>
+          </figcaption>
         </figure>
       </div>
     </section>
-    <section class="paper" aria-labelledby="lampah">
-      <p class="label">Lelampahan</p>
-      <h2 id="lampah">Carita kula kekalih</h2>
-      <ol class="story-cards">
-        <li><h3>Wiwit tepang</h3><p>Nalika nyawisaken pahargyan kulawarga ing Kotagede, kula kekalih lenggah ing satunggal meja, ngronce mlathi. Saking ngriku, kula wiwit tepang.</p></li>
-        <li><h3>Sansaya raket</h3><p>Saben wangsul dhateng Kotagede, kula kekalih nyawisaken wekdal kangge mlampah sesarengan. Ing margi, kathah carita ingkang saged kula andum.</p></li>
-        <li><h3>Silaturahmi kulawarga</h3><p>Ing satunggaling sonten, kulawarga Bagas sowan dhateng griyanipun Sekar. Kanthi pangestu tiyang sepuh, kula kekalih sarujuk nemtokaken dinten pawiwahan.</p></li>
-      </ol>
-    </section>
-    <section class="paper vows" aria-labelledby="janji">
-      <p class="label">Saking kula kekalih</p>
-      <h2 id="janji">Griya ingkang kula impekaken</h2>
-      <blockquote>“Mugi ing meja tansah wonten cangkir kalih, wonten wekdal kangge mirengaken satunggal lan satunggalipun, saha kursi kangge sinten kemawon ingkang rawuh.”</blockquote>
-      <p>Mekaten pangajeng-ajeng kula kekalih. Nyuwun pangestu, mugi kula saged tansah ngreksa katresnan punika ing saben dinten.</p>
-    </section>
-    <section id="acara" class="paper schedule">
-      <p class="label">Dinten pahargyan</p>
-      <h2>Reroncening adicara ing pendhapa</h2>
+
+    <!-- COUNTDOWN & ACARA -->
+    <section id="acara" class="paper acara" aria-labelledby="judul-acara">
+      <p class="eyebrow">Save The Date</p>
+      <h2 class="section-title" id="judul-acara">Reroncening Acara</h2>
+      <p class="lead">Kanthi suka cita, kula kekalih ngaturi rawuh panjenengan wonten ing acara ingkang badhe kalampahaken:</p>
+
+      <p class="countdown-label">Ngantos dumugi dinten pahargyan</p>
+      <div class="countdown" id="hitung-mundur" aria-label="Hitung mundur menuju pahargyan" data-target="2027-06-20T08:00:00+07:00">
+        <div class="countdown-box"><span id="cd-hari">--</span><small>Dinten</small></div>
+        <div class="countdown-box"><span id="cd-jam">--</span><small>Jam</small></div>
+        <div class="countdown-box"><span id="cd-menit">--</span><small>Menit</small></div>
+        <div class="countdown-box"><span id="cd-detik">--</span><small>Detik</small></div>
+      </div>
+      <p class="countdown-note" id="cd-catatan">Mangga dipunantos rawuhipun para tamu</p>
 
       <div class="events">
-        <article>
+        <article class="event-card">
           <span class="event-seal" aria-hidden="true">⚭</span>
-          <h3>Akad nikah</h3>
-          <time datetime="2027-06-20">Ahad, 20 Juni 2027</time>
-          <p>08.00–09.00 WIB</p>
-          <p>Ing ngarsaning kulawarga, kula kekalih badhe ngucap janji dados garwa.</p>
-          <address>Pendhapa Kajengan<br>RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
-          <a class="event-map" href="https://www.google.com/maps/search/?api=1&amp;query=Pendopo+Kajengan%2C+Prenggan%2C+Kotagede%2C+Yogyakarta" target="_blank" rel="noopener">Pirsani peta pendhapa ↗</a>
+          <p class="event-kind">Acara</p>
+          <h3>Akad Nikah</h3>
+          <div class="event-detail">
+            <p class="event-day">Ahad</p>
+            <p class="event-date"><time datetime="2027-06-20">20 Juni 2027</time></p>
+            <p class="event-time">Pukul 08.00 – 09.00 WIB</p>
+          </div>
+          <p class="event-desc">Ing ngarsaning kulawarga, kula kekalih badhe ngucap janji dados garwa.</p>
+          <address class="event-place"><strong>Pendhapa Kajengan</strong><br>RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
+          <a class="btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Pendopo+Kajengan%2C+Prenggan%2C+Kotagede%2C+Yogyakarta" target="_blank" rel="noopener">Buka Peta Lokasi ↗</a>
         </article>
-        <article>
+        <article class="event-card">
           <span class="event-seal" aria-hidden="true">✿</span>
-          <h3 lang="jv">Pahargyan</h3>
-          <time datetime="2027-06-20">Ahad, 20 Juni 2027</time>
-          <p>11.00–14.00 WIB</p>
-          <p>Sasampunipun akad, sumangga kembul dhahar saha ngasta foto sesarengan kaliyan kula kekalih.</p>
-          <address>Pendhapa Kajengan<br>RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
-          <a class="event-map" href="https://www.google.com/maps/search/?api=1&amp;query=Pendopo+Kajengan%2C+Prenggan%2C+Kotagede%2C+Yogyakarta" target="_blank" rel="noopener">Pirsani peta pendhapa ↗</a>
+          <p class="event-kind">Acara</p>
+          <h3 lang="jv">Resepsi / Pahargyan</h3>
+          <div class="event-detail">
+            <p class="event-day">Ahad</p>
+            <p class="event-date"><time datetime="2027-06-20">20 Juni 2027</time></p>
+            <p class="event-time">Pukul 11.00 – 14.00 WIB</p>
+          </div>
+          <p class="event-desc">Sasampunipun akad, sumangga kembul dhahar saha ngasta foto sesarengan.</p>
+          <address class="event-place"><strong>Pendhapa Kajengan</strong><br>RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
+          <a class="btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Pendopo+Kajengan%2C+Prenggan%2C+Kotagede%2C+Yogyakarta" target="_blank" rel="noopener">Buka Peta Lokasi ↗</a>
         </article>
       </div>
     </section>
-    <section id="panduan" class="paper guide">
-      <p class="label">Pitedah tumrap tamu</p>
-      <h2>Kepanggih ing Kotagede</h2>
-      <address>Pendhapa Kajengan<br>RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
-      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pendopo+Kajengan%2C+Prenggan%2C+Kotagede%2C+Yogyakarta" target="_blank" rel="noopener">Pirsani pendhapa ing peta ↗</a></p>
-      <details>
-        <summary>Menawi badhe nyekseni akad, prayoginipun rawuh jam pinten?</summary>
-        <p>Akad badhe kawiwitan tabuh 08.00 WIB. Sumangga rawuh langkung rumiyin supados saged sapa aruh kaliyan kulawarga saha lenggah saderengipun akad.</p>
-      </details>
-      <details>
-        <summary>Kados pundi menawi namung saged rawuh ing pahargyan?</summary>
-        <p>Kula kekalih nengga rawuhipun panjenengan ing pendhapa wiwit tabuh 11.00 dumugi 14.00 WIB. Sumangga dhahar saha foto sesarengan.</p>
-      </details>
+
+    <!-- CERITA CINTA -->
+    <section class="paper cerita" aria-labelledby="judul-cerita">
+      <p class="eyebrow">Love Story</p>
+      <h2 class="section-title" id="judul-cerita">Lelampahan Kula Kekalih</h2>
+      <ol class="story-timeline">
+        <li class="story-item">
+          <span class="story-dot" aria-hidden="true"></span>
+          <div class="story-card">
+            <p class="story-step">01</p>
+            <h3>Wiwit Tepang</h3>
+            <p>Nalika nyawisaken pahargyan kulawarga ing Kotagede, kula kekalih lenggah ing satunggal meja, ngronce mlathi. Saking ngriku, kula wiwit tepang.</p>
+          </div>
+        </li>
+        <li class="story-item">
+          <span class="story-dot" aria-hidden="true"></span>
+          <div class="story-card">
+            <p class="story-step">02</p>
+            <h3>Sansaya Raket</h3>
+            <p>Saben wangsul dhateng Kotagede, kula kekalih nyawisaken wekdal kangge mlampah sesarengan. Ing margi, kathah carita ingkang saged kula andum.</p>
+          </div>
+        </li>
+        <li class="story-item">
+          <span class="story-dot" aria-hidden="true"></span>
+          <div class="story-card">
+            <p class="story-step">03</p>
+            <h3>Silaturahmi Kulawarga</h3>
+            <p>Ing satunggaling sonten, kulawarga Bagas sowan dhateng griyanipun Sekar. Kanthi pangestu tiyang sepuh, kula kekalih sarujuk nemtokaken dinten pawiwahan.</p>
+          </div>
+        </li>
+        <li class="story-item">
+          <span class="story-dot" aria-hidden="true"></span>
+          <div class="story-card">
+            <p class="story-step">04</p>
+            <h3>Lamaran</h3>
+            <p>Kanthi niat ingkang tulus, Bagas ngaturaken pinang kaliyan Sekar. Alhamdulillah, kekalihipun dipunparengaken lumampah wonten ing dalan pawiwahan.</p>
+          </div>
+        </li>
+      </ol>
     </section>
-    <section class="paper" aria-labelledby="restu">
-      <p class="label" lang="jv">Pangestu</p>
-      <h2 id="restu">Sangu tumrap dinten benjing</h2>
-      <p>Pangestu panjenengan sampun cekap tumrap kula. Menawi kersa, sumangga nyerat pitutur, kenangan, utawi resep kulawarga. Serat punika badhe kula waos sesarengan sasampunipun pahargyan.</p>
+
+    <!-- GALERI -->
+    <section id="galeri" class="paper galeri" aria-labelledby="judul-galeri">
+      <p class="eyebrow">Our Gallery</p>
+      <h2 class="section-title" id="judul-galeri">Galeri Foto</h2>
+      <p class="lead">Setitik kenangan ing lelampahan kula kekalih.</p>
+      <div class="gallery-grid">
+        <figure class="gallery-item wide"><a class="foto-utuh" href="sekar-bagas.png"><img src="sekar-bagas.png" alt="Sekar dan Bagas bersama" loading="lazy"></a></figure>
+        <figure class="gallery-item"><a class="foto-utuh" href="sekar.png"><img src="sekar.png" alt="Sekar" loading="lazy"></a></figure>
+        <figure class="gallery-item"><a class="foto-utuh" href="bagas.png"><img src="bagas.png" alt="Bagas" loading="lazy"></a></figure>
+      </div>
+    </section>
+
+    <!-- UCAPAN & DOA / RSVP -->
+    <section id="ucapan" class="paper ucapan" aria-labelledby="judul-ucapan">
+      <p class="eyebrow">Wishes &amp; RSVP</p>
+      <h2 class="section-title" id="judul-ucapan">Ucapan &amp; Doa Restu</h2>
+      <p class="lead">Mugi kersa paring donga pangestu saha ucapan kagem kula kekalih. Rawuhing para tamu sanget kula ajeng-ajeng.</p>
+      <form class="wish-form" id="wish-form">
+        <label class="field"><span>Nama</span><input type="text" id="wish-name" name="name" placeholder="Nama panjenengan" required></label>
+        <label class="field"><span>Konfirmasi Kehadiran</span>
+          <select id="wish-attend" name="attend">
+            <option value="Hadir">Hadir</option>
+            <option value="Insya Allah Hadir">Insya Allah Hadir</option>
+            <option value="Belum Pasti">Belum Pasti</option>
+            <option value="Berhalangan">Berhalangan</option>
+          </select>
+        </label>
+        <label class="field"><span>Ucapan &amp; Doa</span><textarea id="wish-message" name="message" rows="4" placeholder="Tulisen ucapan lan donga..." required></textarea></label>
+        <button type="submit" class="btn-primary">Kirim Ucapan</button>
+      </form>
+      <div class="wish-list" id="wish-list" aria-live="polite"></div>
+    </section>
+
+    <!-- HADIAH -->
+    <section class="paper hadiah" aria-labelledby="judul-hadiah">
+      <p class="eyebrow">Wedding Gift</p>
+      <h2 class="section-title" id="judul-hadiah">Tanda Kasih</h2>
+      <p class="lead">Pangestu panjenengan punika sampun dados kanugrahan ingkang paling ageng. Nanging menawi kersa paring tandha tresna, saged lumantar:</p>
+      <div class="gift-cards">
+        <div class="gift-card">
+          <p class="gift-bank">BCA</p>
+          <p class="gift-number" id="rek1">1234567890</p>
+          <p class="gift-name">a.n. Sekar Ayuningtyas</p>
+          <button class="btn-copy" data-copy="1234567890" type="button">Salin Nomor</button>
+        </div>
+        <div class="gift-card">
+          <p class="gift-bank">BNI</p>
+          <p class="gift-number" id="rek2">0987654321</p>
+          <p class="gift-name">a.n. Bagas Pradipta</p>
+          <button class="btn-copy" data-copy="0987654321" type="button">Salin Nomor</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENUTUP -->
+    <section class="paper penutup" aria-labelledby="judul-penutup">
+      <p class="eyebrow" lang="jv">Pangestu</p>
+      <h2 class="section-title" id="judul-penutup">Matur Nuwun</h2>
+      <p class="lead">Mugi Gusti Allah SWT paring berkah dhumateng pawiwahan kula kekalih, lan mugi keparenga dados kulawarga ingkang sakinah, mawaddah, warahmah. Aamiin.</p>
+      <p class="lead">Kawula kekalih,</p>
+      <p class="penutup-nama">Sekar &amp; Bagas</p>
+      <p class="penutup-keluarga">Sakloron Kulawarga Ageng<br>Bapak Wiratama &amp; Ibu Raras<br>Bapak Pranata &amp; Ibu Wening</p>
     </section>
   </main>
-  <footer><em lang="jv">Matur nuwun sanget</em><p>Ngantos kepanggih ing Kotagede.</p><p>Sekar &amp; Bagas sakulawarga</p></footer>
+
+  <footer class="site-footer">
+    <p class="footer-names">Sekar &amp; Bagas</p>
+    <p>20 Juni 2027 &middot; Kotagede, Yogyakarta</p>
+    <p class="footer-made">Damel kanthi tresna</p>
+  </footer>
+
   <p class="kembali"><a href="#top">Wangsul minggah ↑</a></p>
+
+  <nav class="bottom-nav" aria-label="Navigasi cepat">
+    <a href="#mempelai" class="nav-item" data-target="mempelai">
+      <span class="bn-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </span>
+      <span class="bn-label">Mempelai</span>
+    </a>
+    <a href="#acara" class="nav-item" data-target="acara">
+      <span class="bn-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </span>
+      <span class="bn-label">Acara</span>
+    </a>
+    <a href="#galeri" class="nav-item" data-target="galeri">
+      <span class="bn-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+      </span>
+      <span class="bn-label">Galeri</span>
+    </a>
+    <a href="#ucapan" class="nav-item" data-target="ucapan">
+      <span class="bn-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </span>
+      <span class="bn-label">Ucapan</span>
+    </a>
+  </nav>
+
+  <script>
+  (function () {
+    // Bottom nav active state (scroll-spy) + responsive click
+    var navItems = Array.prototype.slice.call(document.querySelectorAll('.bottom-nav .nav-item'));
+    var sections = navItems.map(function (a) { return document.getElementById(a.getAttribute('data-target')); }).filter(Boolean);
+    function setActive(id) {
+      navItems.forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-target') === id); });
+    }
+    navItems.forEach(function (a) {
+      a.addEventListener('click', function () { setActive(a.getAttribute('data-target')); });
+    });
+    function onScroll() {
+      var offset = window.innerHeight * 0.35;
+      var current = '';
+      sections.forEach(function (sec) {
+        var r = sec.getBoundingClientRect();
+        if (r.top <= offset && r.bottom > offset) current = sec.id;
+      });
+      if (current) setActive(current);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Countdown
+    var el = document.getElementById('hitung-mundur');
+    if (el) {
+      var target = new Date(el.getAttribute('data-target')).getTime();
+      var ids = ['cd-hari', 'cd-jam', 'cd-menit', 'cd-detik'];
+      function pad(n) { return n < 10 ? '0' + n : String(n); }
+      function tick() {
+        var diff = target - Date.now();
+        if (diff <= 0) {
+          ids.forEach(function (id) { document.getElementById(id).textContent = '00'; });
+          var note = document.getElementById('cd-catatan');
+          if (note) note.textContent = 'Dinten pahargyan sampun rawuh. Sugeng rawuh para tamu.';
+          clearInterval(timer);
+          return;
+        }
+        var s = Math.floor(diff / 1000);
+        var vals = [Math.floor(s / 86400), Math.floor((s % 86400) / 3600), Math.floor((s % 3600) / 60), s % 60];
+        ids.forEach(function (id, i) { document.getElementById(id).textContent = pad(vals[i]); });
+      }
+      tick();
+      var timer = setInterval(tick, 1000);
+    }
+
+    // Copy rekening
+    document.querySelectorAll('.btn-copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.getAttribute('data-copy');
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).then(function () { btn.textContent = 'Tersalin!'; setTimeout(function(){ btn.textContent = 'Salin Nomor'; }, 1500); });
+        } else {
+          var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); document.body.removeChild(t);
+          btn.textContent = 'Tersalin!'; setTimeout(function(){ btn.textContent = 'Salin Nomor'; }, 1500);
+        }
+      });
+    });
+
+    // Wishes (localStorage)
+    var KEY = 'wishes-sekar-bagas';
+    function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch(e) { return []; } }
+    function save(list) { localStorage.setItem(KEY, JSON.stringify(list)); }
+    function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+    function render() {
+      var list = load();
+      var wrap = document.getElementById('wish-list');
+      if (!list.length) { wrap.innerHTML = '<p class="wish-empty">D dereng wonten ucapan. Dados ingkang sepisan.</p>'; return; }
+      wrap.innerHTML = list.slice().reverse().map(function(w){
+        return '<div class="wish-item"><div class="wish-head"><strong>'+escapeHtml(w.name)+'</strong><span class="wish-badge">'+escapeHtml(w.attend)+'</span></div><p>'+escapeHtml(w.message)+'</p></div>';
+      }).join('');
+    }
+    var form = document.getElementById('wish-form');
+    if (form) {
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = document.getElementById('wish-name').value.trim();
+        var attend = document.getElementById('wish-attend').value;
+        var message = document.getElementById('wish-message').value.trim();
+        if (!name || !message) return;
+        var list = load();
+        list.push({ name: name, attend: attend, message: message, at: new Date().toISOString() });
+        save(list);
+        form.reset();
+        render();
+      });
+      render();
+    }
+  })();
+  </script>
 </body>
 </html>
+
+
+
