@@ -542,3 +542,14 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
 .wax-seal .kayon { width: 49%; height: auto; margin: 0; }
 .letter-prompt { position: absolute; inset: auto 0 9%; color: #fff0d2; font: 600 1rem var(--serif); letter-spacing: .12em; text-transform: uppercase; }
 .envelope-guest { font: 500 1.65rem var(--serif); }
+.hadiah .gift-cards { max-width: 42rem; align-items: start; }
+.hadiah .gift-card, .gift-delivery { padding: 1.6rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--bg-card); }
+.hadiah .gift-bank { font: 600 1rem var(--sans); text-transform: uppercase; letter-spacing: .1em; }
+.gift-wallet { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); }
+.gift-copy summary { border: 1px solid var(--line); border-radius: 2rem; padding: .55rem; cursor: pointer; color: var(--gold); }
+.gift-copy label { display: grid; gap: .4rem; margin-top: .8rem; font-size: .85rem; }
+.gift-copy :is(input, textarea) { width: 100%; background: var(--bg); color: var(--paper); border: 1px solid var(--line); padding: .6rem; user-select: all; }
+.gift-delivery { max-width: 42rem; margin: 2rem auto 0; text-align: left; }
+.gift-delivery h3 { font: 500 2rem var(--serif); color: var(--gold); }
+.gift-delivery address { margin: .8rem 0 1.2rem; }
+@media (max-width: 900px) { .gift-wallet { width: 100%; } }
