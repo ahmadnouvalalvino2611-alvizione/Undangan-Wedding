@@ -64,10 +64,8 @@ button { cursor: pointer; }
   content: "";
   position: absolute; inset: 0;
   background:
-    linear-gradient(180deg, rgba(24,15,10,.45) 0%, rgba(24,15,10,.58) 45%, rgba(24,15,10,.86) 100%),
-    url("sekar-bagas.webp") center 25% / cover no-repeat;
-  filter: saturate(.35) sepia(.22) brightness(.68);
-  transform: scale(1.02);
+    radial-gradient(ellipse at 50% 25%, rgba(90,62,42,.55) 0%, rgba(42,27,18,.72) 55%, rgba(22,14,10,.92) 100%),
+    linear-gradient(180deg, rgba(35,22,15,.35) 0%, rgba(24,15,10,.78) 100%);
 }
 .cover::after {
   content: "";
@@ -522,3 +520,4 @@ button { cursor: pointer; }
   .envelope-flap, .envelope-letter, .envelope-seal, .button-ghost,
   .person-card img, .gallery-item img, .button, .btn-primary, .btn-outline, .btn-copy { transition: none; }
 }
+
