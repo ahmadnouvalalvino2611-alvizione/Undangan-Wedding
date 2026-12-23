@@ -308,10 +308,7 @@ button { cursor: pointer; }
 .bottom-nav .nav-item.active { color: #2f1d14; background: linear-gradient(180deg, #f0d98f, #d3a95f); box-shadow: 0 4px 12px rgba(0,0,0,.2); }
 .bottom-nav .nav-item:active { transform: scale(.96); }
 
-@media (min-width: 900px) {
-  .bottom-nav { display: none; }
-  .isi-undangan { padding-bottom: 0; }
-}
+
 @media (max-width: 899px) {
   .site-header nav { display: none; }
   .site-header { padding: 10px 18px; }
@@ -466,3 +463,26 @@ button { cursor: pointer; }
   z-index: 4;
   width: clamp(2rem, 6vw, 5rem);
 }
+
+.bottom-nav {
+  width: min(34rem, calc(100% - 12px)); display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0;
+  padding: 5px 6px; border-radius: 2rem; bottom: max(.5rem, env(safe-area-inset-bottom));
+}
+.bottom-nav .nav-item { position: relative; min-width: 0; min-height: 48px; padding: 4px 0 8px; }
+.bn-label { font-size: clamp(.5rem, 1.7vw, .68rem); text-transform: uppercase; }
+.isi-undangan { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
+body:not(:has(main :target)) .bottom-nav a[href="#top"] { color: var(--gold); }
+body:not(:has(main :target)) .bottom-nav a[href="#top"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+body:has(#mempelai:target) .bottom-nav a[href="#mempelai"] { color: var(--gold); }
+body:has(#mempelai:target) .bottom-nav a[href="#mempelai"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+body:has(#acara:target) .bottom-nav a[href="#acara"] { color: var(--gold); }
+body:has(#acara:target) .bottom-nav a[href="#acara"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+body:has(#crita:target) .bottom-nav a[href="#crita"] { color: var(--gold); }
+body:has(#crita:target) .bottom-nav a[href="#crita"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+body:has(#galeri:target) .bottom-nav a[href="#galeri"] { color: var(--gold); }
+body:has(#galeri:target) .bottom-nav a[href="#galeri"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+body:has(#kado:target) .bottom-nav a[href="#kado"] { color: var(--gold); }
+body:has(#kado:target) .bottom-nav a[href="#kado"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+body:has(#ucapan:target) .bottom-nav a[href="#ucapan"] { color: var(--gold); }
+body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
