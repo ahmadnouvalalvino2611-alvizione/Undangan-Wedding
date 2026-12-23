@@ -502,15 +502,16 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
 
 @view-transition { navigation: auto; }
 @keyframes fold-away {
-  to { opacity: 0; transform: perspective(1000px) rotateX(-12deg) translateY(-2rem) scale(.94); }
+  80% { opacity: 1; }
+  to { opacity: 0; transform: perspective(850px) rotateX(155deg); }
 }
 @keyframes unfold-letter {
   from { opacity: 0; transform: translateY(1rem); }
   to { opacity: 1; transform: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .sampul .front-sheet { view-transition-name: serat; }
-  ::view-transition-old(serat) { transform-origin: center top; animation: fold-away .4s ease-in both; }
+  .paper-flap { view-transition-name: tutup-amplop; }
+  ::view-transition-old(tutup-amplop) { transform-origin: center top; animation: fold-away .65s ease-in-out both; }
   .hero-inner { animation: unfold-letter .65s ease-out both; }
   @supports (animation-timeline: view()) {
     :is(.section-title, .ayat, .person-card, .event-card, .story-card, .gallery-item, .gift-card, .wish-form) {
@@ -523,3 +524,21 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none; }
 }
+
+.envelope-scene { width: min(100%, 32rem); text-align: center; }
+.sealed-letter {
+  position: relative; display: block; isolation: isolate; width: 100%; aspect-ratio: 1.75;
+  margin: 2rem auto; border: 1px solid #b08b52; border-radius: .3rem;
+  background: conic-gradient(from 60deg at 50% 48%, #503724 0 60deg, #674733 60deg 180deg, #503724 180deg 240deg, #38261b 240deg);
+  box-shadow: 0 1rem 2rem #110b0880;
+}
+.paper-flap { position: absolute; inset: 0 0 42%; background: linear-gradient(#815c3e,#ad8654); clip-path: polygon(0 0,100% 0,50% 100%); }
+.wax-seal {
+  position: absolute; left: 50%; top: 55%; transform: translate(-50%,-50%);
+  width: clamp(3rem, 12vw, 4.7rem); aspect-ratio: 1; border: 3px double #d8b879;
+  border-radius: 50%; background: #48311d; display: grid; place-items: center;
+  box-shadow: 0 3px 8px #23160e88;
+}
+.wax-seal .kayon { width: 49%; height: auto; margin: 0; }
+.letter-prompt { position: absolute; inset: auto 0 9%; color: #fff0d2; font: 600 1rem var(--serif); letter-spacing: .12em; text-transform: uppercase; }
+.envelope-guest { font: 500 1.65rem var(--serif); }
