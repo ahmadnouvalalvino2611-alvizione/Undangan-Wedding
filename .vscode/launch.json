@@ -1,0 +1,12 @@
+{
+  "configurations": [
+    {
+      "name": "Undangan Wedding (Laragon)",
+      "webRoot": "${workspaceFolder}",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost/Undangan%20Wedding/index.html?v=2"
+    }
+  ],
+  "version": "0.2.0"
+}
