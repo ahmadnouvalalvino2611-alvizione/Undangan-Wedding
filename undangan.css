@@ -424,7 +424,7 @@ button { cursor: pointer; }
   position: absolute;
   width: clamp(3.2rem, 10vw, 8rem);
   aspect-ratio: 1;
-  background: url("ornamen-sudut.png") left bottom / 100% auto no-repeat;
+  background: url("src/ornamen-sudut.webp") left bottom / 100% auto no-repeat;
   clip-path: inset(6% 0 0);
   mix-blend-mode: lighten;
   pointer-events: none;
@@ -570,8 +570,8 @@ body:has(#kado:target) .bottom-nav a[href='#kado']{color:#ffd997}
 body:has(#ucapan:target) .bottom-nav a[href='#ucapan']{color:#ffd997}
 
 /* Latar pendhapa */
-:root{--taman:url("taman.png?v=2")}
-@media(orientation:portrait){:root{--taman:url("tegak.png?v=2")}}
+:root{--taman:url("src/taman.webp?v=2")}
+@media(orientation:portrait){:root{--taman:url("src/tegak.webp?v=2")}}
 .sampul .front,.isi-undangan .penutup{
  background:linear-gradient(#2f170d55,#23110980),var(--taman) center/100% 100% no-repeat,#75472e;
  background-blend-mode:normal,luminosity;
@@ -597,3 +597,32 @@ body:has(#ucapan:target) .bottom-nav a[href='#ucapan']{color:#ffd997}
  .story-item:nth-child(even) .story-card{margin-left:auto}
  .cerita .story-item{padding-bottom:10px}
 }
+
+/* Pawiwahan Sekar & Bagas */
+.isi-undangan .hero{background:linear-gradient(#180d08cc,#29160ef2),var(--taman) center/cover;display:grid;place-items:center;padding:44px 18px 104px;min-height:100svh}
+.hero .hero-photo,.mempelai .person-card .foto-utuh{border-radius:50% 50% 8px 8px / 38% 38% 8px 8px;border:1px solid #cfa965;padding:6px;outline:1px solid #d7ab6166;outline-offset:5px;box-shadow:0 16px 38px #1e0a0533}
+.hero .hero-photo{width:min(49vw,28svh);margin:28px auto}
+.hero-photo figcaption{display:none}
+.hero h1 .amp{display:block;font-style:italic;font-size:.72em;margin:.12em auto;color:#e3bd7c}
+.hero .hero-date{letter-spacing:.15em;line-height:1.8}
+.hero .jadwal{display:inline-flex;gap:18px;align-items:center;margin-top:22px;padding:12px 22px;border-radius:32px;background:#efd299;color:#341e10;font:600 12px var(--sans);text-decoration:none}
+.hero .jadwal:hover,.hero .jadwal:focus-visible{background:#fff1ce}
+@media(min-width:901px){
+.hero .hero-inner{display:grid;grid-template-columns:42% 1fr;column-gap:5%;grid-template-rows:1fr auto auto 1fr;max-width:1040px;justify-items:center;align-items:center}
+.hero .hero-photo{grid-column:1;grid-row:1/5;width:min(33vw,49svh,390px);margin:auto}
+.hero .eyebrow{align-self:end}
+.hero .jadwal{align-self:start}
+.hero #pasangan{font-size:clamp(44px,5.3vw,72px);margin:24px 0 0}
+}
+#mempelai{background:radial-gradient(ellipse at top,#fffaf0,#efdec1);--gold:#895922;--line:#ab7d42;color:#422519}
+#mempelai :is(.person-name,.section-title,.person-parents strong){color:#48271c}
+#mempelai :is(.lead,.person-parents){color:#654835}
+#mempelai :is(.eyebrow,.person-role,.couple-sep span){color:#885125}
+#mempelai .person-card{margin:0;padding:12px 0}
+#mempelai .foto-utuh{width:min(63vw,282px);margin:0 auto 30px;overflow:hidden;background:#fff8ec}
+#mempelai .foto-utuh img{border-radius:inherit;box-shadow:none;border:0}
+#mempelai .person-name{font-size:clamp(32px,4vw,47px);font-style:italic;line-height:1.15}
+#mempelai .couple-sep{padding:0}
+.pembuka .lead{max-width:590px;text-wrap:pretty}
+.bottom-nav{box-shadow:0 8px 32px #14080466;border:1px solid #d5b07077}
+@media(min-width:901px){.hero #pasangan{font-size:clamp(38px,4.45vw,59px)}} @media(max-width:900px){.isi-undangan .hero{grid-template-columns:minmax(0,1fr)}.hero #pasangan{font-size:min(8.6vw,5.6svh);white-space:normal}}
