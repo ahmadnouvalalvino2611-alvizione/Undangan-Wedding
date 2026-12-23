@@ -599,7 +599,7 @@ body:has(#ucapan:target) .bottom-nav a[href='#ucapan']{color:#ffd997}
 }
 
 /* Pawiwahan Sekar & Bagas */
-.isi-undangan .hero{background:linear-gradient(#180d08cc,#29160ef2),var(--taman) center/cover;display:grid;place-items:center;padding:44px 18px 104px;min-height:100svh}
+.isi-undangan .hero{background:radial-gradient(ellipse at 30% 35%,#593720,#301b10 54%,#190e08);display:grid;place-items:center;padding:44px 18px 104px;min-height:100svh}
 .hero .hero-photo,.mempelai .person-card .foto-utuh{border-radius:50% 50% 8px 8px / 38% 38% 8px 8px;border:1px solid #cfa965;padding:6px;outline:1px solid #d7ab6166;outline-offset:5px;box-shadow:0 16px 38px #1e0a0533}
 .hero .hero-photo{width:min(49vw,28svh);margin:28px auto}
 .hero-photo figcaption{display:none}
@@ -626,3 +626,8 @@ body:has(#ucapan:target) .bottom-nav a[href='#ucapan']{color:#ffd997}
 .pembuka .lead{max-width:590px;text-wrap:pretty}
 .bottom-nav{box-shadow:0 8px 32px #14080466;border:1px solid #d5b07077}
 @media(min-width:901px){.hero #pasangan{font-size:clamp(38px,4.45vw,59px)}} @media(max-width:900px){.isi-undangan .hero{grid-template-columns:minmax(0,1fr)}.hero #pasangan{font-size:min(8.6vw,5.6svh);white-space:normal}}
+
+.hero .wedding-date{width:100%;min-width:0;text-align:center}
+.hero .timer{color:#efd299;font:600 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-top:18px;gap:6px}
+.hero .timer span{width:min(22%,74px);background:#301b1066;border-color:#d5b07077}
+.hero .timer b{color:#fff0cf;letter-spacing:0}

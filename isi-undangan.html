@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="undangan.css?v=mlathi-4">
+  <link rel="stylesheet" href="undangan.css?v=mlathi-5">
 </head>
 <body class="isi-undangan" id="top">
 
@@ -22,7 +22,13 @@
           <button type="button" class="foto-utuh" popovertarget="foto-sekar-bagas" aria-label="Bikak foto Sekar lan Bagas"><img src="src/sekar-bagas.webp" alt="Sekar lan Bagas ngagem busana penganten Jawa"></button>
         <figcaption>Sang Panganten</figcaption></figure>
         <h1 id="pasangan">Sekar Ayuningtyas <span class="amp">&amp;</span> Bagas Pradipta</h1>
-        <p class="hero-date"><time datetime="2027-06-20">Ahad, 20 Juni 2027</time> · Kotagede</p>
+        <div class="wedding-date">
+          <p class="hero-date"><time datetime="2027-06-20">Ahad, 20 Juni 2027</time> · Kotagede</p>
+          <div class="timer" role="timer" aria-label="Hitung mundur menuju ijab kabul" lang="id">
+            <span><b>00</b>Hari</span><span><b>00</b>Jam</span>
+            <span><b>00</b>Menit</span><span><b>00</b>Detik</span>
+          </div>
+        </div>
         <a class="jadwal" href="#acara">Reroncening Adicara <span aria-hidden="true">↓</span></a>
 
       </div>
@@ -278,6 +284,26 @@
   <div popover id="foto-sekar-bagas" class="album-view"><img src="src/sekar-bagas.webp" alt="Sekar saha Bagas" loading="lazy"><div><span>Sekar saha Bagas</span><button type="button" popovertarget="foto-sekar-bagas" popovertargetaction="hide">Tutup</button></div></div>
   <div popover id="foto-sekar" class="album-view"><img src="src/sekar.webp" alt="Sekar Ayuningtyas" loading="lazy"><div><span>Sekar Ayuningtyas</span><button type="button" popovertarget="foto-sekar" popovertargetaction="hide">Tutup</button></div></div>
   <div popover id="foto-bagas" class="album-view"><img src="src/bagas.webp" alt="Bagas Pradipta" loading="lazy"><div><span>Bagas Pradipta</span><button type="button" popovertarget="foto-bagas" popovertargetaction="hide">Tutup</button></div></div>
+<script>
+(() => {
+  const timer = document.querySelector('.timer');
+  const fields = timer.querySelectorAll('b');
+  const start = Date.parse('2027-06-20T08:00:00+07:00');
+  function update() {
+    const seconds = Math.ceil((start - Date.now()) / 1000);
+    if (seconds <= 0) {
+      timer.textContent = 'Dinten Pawiwahan · 20 Juni 2027';
+      timer.removeAttribute('aria-label');
+      return;
+    }
+    const values = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24,
+      Math.floor(seconds / 60) % 60, seconds % 60];
+    fields.forEach((field, i) => field.textContent = String(values[i]).padStart(2, '0'));
+    setTimeout(update, 1000);
+  }
+  update();
+})();
+</script>
 </body>
 </html>
 
