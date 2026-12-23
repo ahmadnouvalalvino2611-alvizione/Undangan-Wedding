@@ -514,7 +514,7 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
   ::view-transition-old(tutup-amplop) { transform-origin: center top; animation: fold-away .65s ease-in-out both; }
   .hero-inner { animation: unfold-letter .65s ease-out both; }
   @supports (animation-timeline: view()) {
-    :is(.section-title, .ayat, .person-card, .event-card, .story-card, .gallery-item, .gift-card, .wish-form) {
+    :is(.section-title, .paper > .lead, .ayat, .person-card, .event-card, .story-card, .gallery-item, .gift-card, .wish-form) {
       animation: unfold-letter 1s ease-out backwards;
       animation-timeline: view();
       animation-range: entry 0% entry 65%;
@@ -553,3 +553,11 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
 .gift-delivery h3 { font: 500 2rem var(--serif); color: var(--gold); }
 .gift-delivery address { margin: .8rem 0 1.2rem; }
 @media (max-width: 900px) { .gift-wallet { width: 100%; } }
+.iringan {
+  width: min(100%, 18rem);
+  margin: 1rem auto 0;
+  text-align: center;
+  color: #e2bf81;
+}
+.iringan summary { cursor: pointer; }
+.iringan audio { display: block; width: 100%; margin-top: .6rem; }
