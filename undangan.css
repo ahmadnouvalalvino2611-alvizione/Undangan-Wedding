@@ -514,7 +514,7 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
   ::view-transition-old(tutup-amplop) { transform-origin: center top; animation: fold-away .65s ease-in-out both; }
   .hero-inner { animation: unfold-letter .65s ease-out both; }
   @supports (animation-timeline: view()) {
-    :is(.section-title, .paper > .lead, .ayat, .person-card, .event-card, .story-card, .gallery-item, .gift-card, .wish-form) {
+    :is(.section-title, .paper > .lead, .ayat, .person-card, .event-card, .story-card, .gallery-item, .gift-card, .gift-delivery, .wish-form, .penutup-nama) {
       animation: unfold-letter 1s ease-out backwards;
       animation-timeline: view();
       animation-range: entry 0% entry 65%;
@@ -554,10 +554,35 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
 .gift-delivery address { margin: .8rem 0 1.2rem; }
 @media (max-width: 900px) { .gift-wallet { width: 100%; } }
 .iringan {
-  width: min(100%, 18rem);
-  margin: 1rem auto 0;
-  text-align: center;
-  color: #e2bf81;
+  position: fixed;
+  z-index: 61;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  width: min(15rem, 80vw);
+  color-scheme: dark;
 }
-.iringan summary { cursor: pointer; }
-.iringan audio { display: block; width: 100%; margin-top: .6rem; }
+@media (max-width: 60rem) {
+  .iringan { bottom: calc(5rem + env(safe-area-inset-bottom)); }
+}
+@supports selector(audio::-webkit-media-controls-play-button) {
+  .iringan {
+    width: 48px;
+    height: 48px;
+    overflow: hidden;
+    border: 1px solid #967340;
+    border-radius: 50%;
+    background: #211811;
+  }
+  .iringan::-webkit-media-controls-panel {
+    padding: 0;
+    justify-content: center;
+    background: #211811;
+  }
+  .iringan::-webkit-media-controls-play-button { flex: 1; cursor: pointer; }
+  .iringan::-webkit-media-controls-current-time-display,
+  .iringan::-webkit-media-controls-time-remaining-display,
+  .iringan::-webkit-media-controls-timeline,
+  .iringan::-webkit-media-controls-mute-button,
+  .iringan::-webkit-media-controls-volume-slider,
+  .iringan::-webkit-media-controls-overflow-button { display: none; }
+}
