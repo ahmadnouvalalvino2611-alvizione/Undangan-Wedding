@@ -8,19 +8,70 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="undangan.css?v=taman-231226-2">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 35%,#563422,#24140d 80%);color:#f9ebcf;text-align:center;font-family:"Cormorant Garamond",Georgia,serif}
+main{min-height:100vh;min-height:100svh;display:grid;justify-items:center;align-content:center;padding:38px 0;overflow:hidden}
+main:before{content:"";position:fixed;inset:12px;border:1px solid #dbb77755;pointer-events:none}
+p,h1{margin:0}
+.label,a{font:500 clamp(10px,2.6vw,12px) "Plus Jakarta Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#ebca89}
+h1{font-size:clamp(39px,10vw,72px);font-weight:500;margin:8px 0}
+i{color:#ddb572;font-weight:400}
+.date{font-size:19px}
+.mail{position:relative;width:min(82vw,460px,60svh);aspect-ratio:1.62;margin:clamp(32px,6vh,62px) auto 30px;background:#ab7747;border-radius:5px;box-shadow:0 24px 38px #10060088;container-type:inline-size;perspective:1100px}
+.mail>*{position:absolute;inset:0}
+.card{inset:5%;background:#fff7e6;color:#59381e;outline:1px solid #ceab6a;outline-offset:-8px;display:grid;place-content:center;font-size:9cqw;font-style:italic}
+.card:before{content:"❦";font-size:6cqw;color:#ae8039}
+.sides{background:linear-gradient(90deg,#f5deb5,#cfac78 50%,#f4dbb0);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
+.base{background:linear-gradient(#d3ad76,#fbe8c6);clip-path:polygon(0 100%,50% 38%,100% 100%)}
+.lid{height:62%;transform-origin:top;z-index:2;filter:drop-shadow(0 3px 3px #61381355)}
+.lid:before{content:"";position:absolute;inset:0;background:linear-gradient(#fff0d2,#e5bf87);clip-path:polygon(0 0,100% 0,53% 96%,50% 98%,47% 96%)}
+.seal{inset:56% auto auto 50%;transform:translate(-50%,-50%);width:18%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:linear-gradient(130deg,#ffde8c,#b67a31 55%,#eabb63);border:3px double #ffe39e;box-shadow:0 4px 7px #63381188,inset 0 0 0 3px #995e28;color:#633817;font:bold italic 4.8cqw Georgia}
+.guest{font-size:clamp(21px,5vw,27px);margin:6px 0 24px}
+a{display:inline-flex;align-items:center;gap:12px;background:#ebca89;color:#321c10;padding:16px 26px;border-radius:40px;text-decoration:none;letter-spacing:.13em;font-weight:600}
+a:hover{background:#ffe1a9}
+.open .seal{opacity:0;transition:opacity .3s} .open .lid{animation:lift .78s ease-in-out forwards}
+.open .card{animation:slide .8s .67s ease-in-out forwards}
+.open .mail{animation:move 1.5s forwards}
+.open main{animation:fade .42s 1.53s forwards}
+.open main>:not(.mail){opacity:0;transition:opacity .32s}
+@keyframes lift{0%{transform:rotateX(0);z-index:2}49%{z-index:2}50%{z-index:0}100%{transform:rotateX(180deg);z-index:0}}
+.card,.base,.sides{z-index:1}
+@keyframes slide{to{transform:translateY(-78%)}}
+@keyframes move{to{transform:translateY(28%)}}
+@keyframes fade{to{opacity:0;transform:scale(1.08)}}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#190a0333,#190a0344),url("melati.png") center/cover no-repeat}@media(orientation:portrait){body:before{background-size:100% 100%,115% 100%}}</style>
 </head>
-<body class="sampul">
-  <main class="front" aria-labelledby="judul">
-    <div class="envelope-scene">
-      <p class="eyebrow">Serat Ulem Pawiwahan</p>
-      <h1 id="judul">Sekar <i>&amp;</i> Bagas</h1>
-      <p class="front-date">Ahad, 20 Juni 2027 · Kotagede</p>
-      <figure class="hero-photo"><img src="sekar-bagas.webp" alt="Sekar lan Bagas"></figure>
-      <p class="eyebrow">Katur dhumateng</p>
-      <p class="envelope-guest">Para tamu ingkang kinurmatan</p>
-      <a class="open-letter" href="isi-undangan.html?v=2">✉ &nbsp; Buka Undangan</a>
-    </div>
-  </main>
+<body>
+<main>
+<p class="label">Serat Ulem Pawiwahan</p>
+<h1>Sekar <i>&amp;</i> Bagas</h1>
+<p class="date">Ahad, 20 Juni 2027 · Kotagede</p>
+<div class="mail" aria-hidden="true">
+<div class="card">Sekar &amp; Bagas</div>
+<div class="sides"></div><div class="base"></div>
+<div class="lid"><span class="seal" style="top:88%">S&amp;B</span></div>
+</div>
+<p class="label">Katur dhumateng</p>
+<p class="guest">Para tamu ingkang kinurmatan</p>
+<a href="isi-undangan.html?v=2"><svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M2 3L10 9L18 3"/></svg>Buka Undangan</a>
+</main>
+<script>
+const link = document.querySelector('a');
+let timer;
+link.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  event.preventDefault();
+  if (timer) return;
+  document.body.classList.add('open');
+  timer = setTimeout(() => location.assign(link.href), 1960);
+});
+window.addEventListener('pageshow', () => {
+  clearTimeout(timer);
+  timer = null;
+  document.body.classList.remove('open');
+});
+</script>
 </body>
 </html>
+
