@@ -233,6 +233,12 @@
   <p class="kembali"><a href="#top">Wangsul minggah ↑</a></p>
 
   <nav class="bottom-nav" aria-label="Navigasi cepat">
+    <a href="#top" class="nav-item" data-target="top">
+      <span class="bn-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+      </span>
+      <span class="bn-label">Pangiring</span>
+    </a>
     <a href="#mempelai" class="nav-item" data-target="mempelai">
       <span class="bn-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
@@ -272,12 +278,13 @@
     });
     function onScroll() {
       var offset = window.innerHeight * 0.35;
-      var current = '';
+      var current = 'top';
       sections.forEach(function (sec) {
         var r = sec.getBoundingClientRect();
         if (r.top <= offset && r.bottom > offset) current = sec.id;
       });
-      if (current) setActive(current);
+      if (window.scrollY < window.innerHeight * 0.5) current = 'top';
+      setActive(current);
     }
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
