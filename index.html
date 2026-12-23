@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#352219">
+  <meta name="theme-color" content="#120e0b">
   <title>Pawiwahan Sekar &amp; Bagas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="undangan.css?v=truntum-2">
+  <link rel="stylesheet" href="undangan.css?v=truntum-3">
 </head>
 <body class="sampul">
   <main class="front" aria-labelledby="judul">
@@ -16,29 +16,145 @@
       <p class="eyebrow">Serat Ulem Pawiwahan</p>
       <h1 id="judul">Sekar <i>&amp;</i> Bagas</h1>
       <p class="front-date">Ahad, 20 Juni 2027 · Kotagede</p>
-      <a class="sealed-letter" href="isi-undangan.html" aria-label="Bikak amplop pawiwahan Sekar saha Bagas">
-        <span class="paper-flap" aria-hidden="true"></span>
-        <span class="wax-seal" aria-hidden="true"><svg class="kayon kayon-small" viewBox="0 0 160 220" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="prada" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aa7533"/><stop offset=".45" stop-color="#f3d993"/><stop offset="1" stop-color="#ad803e"/></linearGradient>
-                <g id="sulur" stroke-linecap="round">
-                  <path d="M80 154C67 132 39 140 32 120C25 101 47 96 48 109C49 117 37 117 39 110M80 131C73 113 57 110 55 96C52 84 64 79 66 89M80 101C73 89 67 74 73 63"/>
-                  <path d="M58 135Q43 135 40 123Q54 122 58 135ZM65 113Q49 110 48 99Q62 101 65 113ZM73 93Q61 83 63 73Q74 80 73 93ZM41 103Q35 92 45 85Q48 95 41 103Z" fill="currentColor" stroke="none"/>
-                  <path d="M29 133Q33 150 55 147Q47 157 35 154M56 79Q52 68 63 59M68 56Q66 46 76 39"/>
-                </g>
-              </defs>
-              <g stroke="url(#prada)" stroke-width="2.2">
-                <path fill="#3a291c" d="M80 5C73 32 49 56 31 82C10 112 11 132 26 151Q35 162 31 184Q30 193 42 194L72 196L80 204L88 196L118 194Q130 193 129 184Q125 162 134 151C149 132 150 112 129 82C111 56 87 32 80 5Z"/>
-                <path d="M80 20C62 63 22 92 22 121Q22 138 35 153L38 186L80 192L122 186L125 153Q138 138 138 121C138 92 98 63 80 20Z" stroke-width="1"/>
-                <path d="M80 46V161M80 195V216M44 180H116M51 185H109M57 178V161L80 147L103 161V178M67 178V163H93V178M80 163V178"/>
-                <use href="#sulur"/><use href="#sulur" transform="translate(160 0) scale(-1 1)"/>
-              </g>
-            </svg></span>
-        <span class="letter-prompt">Bikak amplop</span>
-      </a>
+      <figure class="hero-photo"><img src="sekar-bagas.webp" alt="Sekar lan Bagas"></figure>
       <p class="eyebrow">Katur dhumateng</p>
       <p class="envelope-guest">Para tamu ingkang kinurmatan</p>
+      <a class="open-letter" href="isi-undangan.html">✉ &nbsp; Buka Undangan</a>
     </div>
   </main>
+  <script>
+'use strict';
+// Isi hanya dengan data yang sudah dikonfirmasi oleh pengantin.
+const acara = {
+  akad: '2027-06-20T08:00:00+07:00',
+  whatsapp: '', // nomor penerima dengan kode negara, tanpa tanda +
+  busana: '', siaran: '', video: '', instagram: ['', ''],
+  wishlist: [] // contoh format item: {nama: '...', url: 'https://...'}
+};
+const one = selector => document.querySelector(selector);
+const all = selector => [...document.querySelectorAll(selector)];
+const tamu = new URLSearchParams(location.search).get('to')?.trim().slice(0,100);
+if (one('.open-letter')) {
+  if (tamu) {
+    one('.envelope-guest').textContent = tamu;
+    one('.open-letter').search = new URLSearchParams({to:tamu});
+  }
+} else {
+  initInvitation();
+}
+function initInvitation() {
+  const digits = all('.timer b');
+  function countdown() {
+    const t = Math.max(0, Math.floor((Date.parse(acara.akad)-Date.now())/1000));
+    [Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60]
+      .forEach((v,i)=>digits[i].textContent=String(v).padStart(2,'0'));
+    if(t) setTimeout(countdown,1000);
+  }
+  countdown();
+
+  const audio = one('audio'), play = one('.iringan button');
+  audio.hidden = true;
+  play.hidden = false;
+  function updatePlayer() {
+    play.textContent = audio.paused ? '▶' : 'Ⅱ';
+    play.setAttribute('aria-label',audio.paused?'Putar gamelan':'Jeda gamelan');
+  }
+  audio.onplay = audio.onpause = updatePlayer;
+  play.onclick = () => audio.paused ? audio.play().catch(()=>{play.textContent='!';play.title='Audio tidak tersedia'}) : audio.pause();
+
+  const links=all('.nav-item');
+  const sections=links.map(link=>document.getElementById(link.hash.slice(1)));
+  function syncNav(){
+    let current=0;
+    sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4) current=i});
+    links.forEach((link,i)=>{
+      if(i===current) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  addEventListener('scroll',syncNav,{passive:true});
+  addEventListener('resize',syncNav);
+  syncNav();
+  if('IntersectionObserver' in window){
+    const reveal=new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('enter');
+        reveal.unobserve(entry.target);
+      }
+    }),{threshold:.06});
+    all('.section-title,.lead,.ayat,.person-card,.event-card,.story-card,.gallery-item,.gift-card,.gift-delivery,.wish-form,.penutup-nama').forEach(el=>reveal.observe(el));
+  }
+  all('.gift-copy').forEach(detail=>{
+    const summary=detail.querySelector('summary'), label=summary.textContent;
+    const field=detail.querySelector('input,textarea');
+    summary.onclick=async ev=>{
+      if(detail.open)return;
+      ev.preventDefault();
+      try{
+        await navigator.clipboard.writeText(field.value);
+        summary.textContent='✓ Tersalin';
+        setTimeout(()=>summary.textContent=label,1800);
+      }catch{
+        detail.open=true;
+        field.select();
+      }
+    };
+  });
+  const photos=all('.album-view');
+  all('.foto-utuh').forEach(link=>{
+    const photo=photos.find(el=>el.querySelector('img').src===link.href);
+    if(photo?.showPopover) link.onclick=e=>{e.preventDefault();photo.showPopover()};
+  });
+  document.addEventListener('keydown',e=>{
+    const i=photos.findIndex(el=>el.matches(':popover-open'));
+    if(i>=0 && ['ArrowRight','ArrowLeft'].includes(e.key)){
+      photos[(i+photos.length+(e.key==='ArrowRight'?1:-1))%photos.length].showPopover();
+    }
+  });
+  const form=one('.wish-form'), f=form.elements;
+  if(tamu) f.asma.value=tamu;
+  f.rawuh.onchange=()=>{
+    const absent=f.rawuh.selectedIndex===3;
+    f.cacah.selectedIndex=absent?5:0;
+    f.cacah.options[5].disabled=!absent;
+    for(let i=0;i<5;i++) f.cacah.options[i].disabled=absent;
+  };
+  f.rawuh.onchange();
+  const status=form.querySelector('output');
+  if (!location.hostname.endsWith('.netlify.app') || acara.whatsapp) {
+  form.querySelector('button').textContent='Kirim melalui WhatsApp ↗';
+  if(!acara.whatsapp)status.textContent='Pilih kontak pengantin di WhatsApp untuk mengirim konfirmasi.';
+  form.onsubmit=e=>{
+    e.preventDefault();
+    const message=['Konfirmasi Pawiwahan Sekar & Bagas',f.asma.value.trim(),f.rawuh.value,f.cacah.value,f.pangestu.value.trim()].join('\n');
+    window.open('https://wa.me/'+acara.whatsapp+'?text='+encodeURIComponent(message),'_blank','noopener');
+    status.textContent='Selesaikan pengiriman di WhatsApp.';
+  };
+  }
+  function addLink(container,label,url){
+    if(!url?.startsWith('https://'))return;
+    const link=document.createElement('a');
+    Object.assign(link,{textContent:label,href:url,target:'_blank',rel:'noopener',className:'btn-outline'});
+    container.append(link);
+  }
+  if(acara.busana){
+    const p=document.createElement('p');
+    p.textContent='Tata Busana · '+acara.busana;
+    one('#acara').append(p);
+  }
+  addLink(one('#acara'),'Siaran Langsung',acara.siaran);
+  addLink(one('#galeri'),'Video Pawiwahan',acara.video);
+  all('.person-card figcaption').forEach((el,i)=>addLink(el,'Instagram',acara.instagram[i]));
+  if(acara.wishlist.length){
+    const list=document.createElement('details'),summary=document.createElement('summary');
+    summary.textContent='Wishlist Kado · '+acara.wishlist.length;
+    list.append(summary);
+    acara.wishlist.forEach(item=>addLink(list,item.nama,item.url));
+    one('#kado').append(list);
+  }
+}
+
+
+  </script>
 </body>
 </html>

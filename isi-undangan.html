@@ -3,30 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#352219">
+  <meta name="theme-color" content="#120e0b">
   <title>Pawiwahan Sekar &amp; Bagas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="undangan.css?v=truntum-2">
+  <link rel="stylesheet" href="undangan.css?v=truntum-3">
 </head>
 <body class="isi-undangan" id="top">
 
-
+  
   <main>
     <!-- HERO -->
     <section class="hero" aria-labelledby="pasangan">
       <div class="hero-inner">
-        <p class="eyebrow" lang="jv">Pahargyan Pawiwahan</p>
+        <p class="eyebrow" lang="jv">Pawiwahan Ageng</p>
         <figure class="hero-photo">
           <a class="foto-utuh" href="sekar-bagas.webp" aria-label="Bikak foto Sekar lan Bagas"><img src="sekar-bagas.webp" alt="Sekar lan Bagas ngagem busana penganten Jawa"></a>
-        </figure>
+        <figcaption>Sang Panganten</figcaption></figure>
         <h1 id="pasangan">Sekar Ayuningtyas <span class="amp">&amp;</span> Bagas Pradipta</h1>
         <p class="hero-date"><time datetime="2027-06-20">Ahad, 20 Juni 2027</time></p>
-        <p class="hero-place">Kotagede, Yogyakarta</p>
-
-        <a class="hero-save" href="#acara">Pirsani adicara</a>
-        <div class="scroll-hint" aria-hidden="true"><span></span></div>
+        <div class="timer" role="timer" aria-label="Menuju akad">
+          <span><b>00</b>Dinten</span><span><b>00</b>Jam</span><span><b>00</b>Menit</span><span><b>00</b>Detik</span>
+        </div>
+        <a class="down" aria-label="Sugeng Rawuh" href="#salam">⌄</a>
       </div>
     </section>
 
@@ -102,6 +102,7 @@
           <a class="btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Pendopo+Kajengan%2C+Prenggan%2C+Kotagede%2C+Yogyakarta" target="_blank" rel="noopener">Buka Peta Lokasi ↗</a>
         </article>
       </div>
+      <a class="btn-outline" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pawiwahan+Sekar+dan+Bagas&amp;dates=20270620T010000Z/20270620T070000Z&amp;location=Pendhapa+Kajengan+Prenggan+Kotagede+Yogyakarta" target="_blank" rel="noopener">Simpan di Kalender</a>
     </section>
 
     <!-- CERITA CINTA -->
@@ -156,6 +157,43 @@
       </div>
     </section>
 
+    <section class="paper family"><p class="eyebrow">Turut Mengundang</p>
+      <h2 class="section-title">Kulawarga Ageng</h2>
+      <p>Bapak Wiratama &amp; Ibu Raras</p><p>Bapak Pranata &amp; Ibu Wening</p>
+    </section>
+    <!-- HADIAH -->
+    <section id="kado" class="paper hadiah" aria-labelledby="judul-hadiah">
+      <p class="eyebrow" lang="jv">Tandha Tresna</p>
+      <h2 class="section-title" id="judul-hadiah">Bebungah Pawiwahan</h2>
+      <p class="lead">Pangestu panjenengan punika sampun dados kanugrahan ingkang paling ageng. Nanging menawi kersa paring tandha tresna, saged lumantar:</p>
+      <div class="gift-cards">
+        <div class="gift-card">
+          <p class="gift-bank">BCA</p>
+          <p class="gift-number" id="rek1">1234567890</p>
+          <p class="gift-name">a.n. Sekar Ayuningtyas</p>
+          <details class="gift-copy"><summary>Salin nomer</summary><label>Pilih nomer, lajeng salin<input readonly value="1234567890"></label></details>
+        </div>
+        <div class="gift-card">
+          <p class="gift-bank">BNI</p>
+          <p class="gift-number" id="rek2">0987654321</p>
+          <p class="gift-name">a.n. Bagas Pradipta</p>
+          <details class="gift-copy"><summary>Salin nomer</summary><label>Pilih nomer, lajeng salin<input readonly value="0987654321"></label></details>
+        </div>
+        <div class="gift-card gift-wallet">
+          <p class="gift-bank">DANA</p>
+          <p class="gift-number">0812 3456 7890</p>
+          <p class="gift-name">a.n. Sekar Ayuningtyas</p>
+          <details class="gift-copy"><summary>Salin nomer</summary><label>Pilih nomer, lajeng salin<input readonly value="081234567890"></label></details>
+        </div>
+      </div>
+      <aside class="gift-delivery">
+        <h3>Kado fisik</h3>
+        <p>Menawi kersa ngaturaken bebungah nalika pahargyan, sumangga dipunbekta dhateng pendhapa.</p>
+        <address>Pendhapa Kajengan, RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
+        <details class="gift-copy"><summary>Salin alamat</summary><label>Pilih alamat, lajeng salin<textarea readonly rows="2">Pendhapa Kajengan, RW 10, Prenggan, Kotagede, Kota Yogyakarta</textarea></label></details>
+      </aside>
+    </section>
+
     <!-- UCAPAN & DOA / RSVP -->
     <section id="ucapan" class="paper ucapan" aria-labelledby="judul-ucapan">
       <p class="eyebrow" lang="jv">Pangestu &amp; Ulem</p>
@@ -179,38 +217,7 @@
           <textarea name="pangestu" rows="3" maxlength="1000" placeholder="Sumangga nyerat pangestu kanggé penganten kekalih…"></textarea>
         </label>
         <button class="btn-primary" type="submit">Kintun konfirmasi saha donga</button>
-      </form>
-    </section>
-
-    <!-- HADIAH -->
-    <section id="kado" class="paper hadiah" aria-labelledby="judul-hadiah">
-      <p class="eyebrow" lang="jv">Tandha Tresna</p>
-      <h2 class="section-title" id="judul-hadiah">Bebungah Pawiwahan</h2>
-      <p class="lead">Pangestu panjenengan punika sampun dados kanugrahan ingkang paling ageng. Nanging menawi kersa paring tandha tresna, saged lumantar:</p>
-      <div class="gift-cards">
-        <div class="gift-card">
-          <p class="gift-bank">BCA</p>
-          <p class="gift-number" id="rek1">1234567890</p>
-          <p class="gift-name">a.n. Sekar Ayuningtyas</p>
-          <details class="gift-copy"><summary>Salin nomer</summary><label>Pilih nomer, lajeng salin<input readonly value="1234567890"></label></details>
-        </div>
-        <div class="gift-card">
-          <p class="gift-bank">BNI</p>
-          <p class="gift-number" id="rek2">0987654321</p>
-          <p class="gift-name">a.n. Bagas Pradipta</p>
-          <details class="gift-copy"><summary>Salin nomer</summary><label>Pilih nomer, lajeng salin<input readonly value="0987654321"></label></details>
-        </div>
-        <div class="gift-card gift-wallet">
-          <p class="gift-bank">E-wallet</p>
-          <p class="gift-name">Nomer dompet digital dereng kacawisaken.</p>
-        </div>
-      </div>
-      <aside class="gift-delivery">
-        <h3>Kado fisik</h3>
-        <p>Menawi kersa ngaturaken bebungah nalika pahargyan, sumangga dipunbekta dhateng pendhapa.</p>
-        <address>Pendhapa Kajengan, RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
-        <details class="gift-copy"><summary>Salin alamat</summary><label>Pilih alamat, lajeng salin<textarea readonly rows="2">Pendhapa Kajengan, RW 10, Prenggan, Kotagede, Kota Yogyakarta</textarea></label></details>
-      </aside>
+      <output role="status"></output></form>
     </section>
 
     <!-- PENUTUP -->
@@ -219,11 +226,11 @@
       <h2 class="section-title" id="judul-penutup">Matur Nuwun</h2>
       <p class="lead">Mugi Gusti Allah SWT paring berkah dhumateng pawiwahan kula kekalih, lan mugi keparenga dados kulawarga ingkang sakinah, mawaddah, warahmah. Aamiin.</p>
       <p class="lead">Kawula kekalih,</p>
-      <p class="penutup-nama">Sekar &amp; Bagas</p>
+      <p class="penutup-nama">Sekar Ayuningtyas &amp; Bagas Pradipta</p>
       <p class="penutup-keluarga">Sakloron Kulawarga Ageng<br>Bapak Wiratama &amp; Ibu Raras<br>Bapak Pranata &amp; Ibu Wening</p>
     </section>
   </main>
-  <div class="iringan">
+  <div class="iringan"><button hidden type="button" aria-label="Putar gamelan">▶</button>
     <audio controls loop preload="auto" aria-label="Iringan gamelan pawiwahan" title="Iringan gamelan" src="iringan-pawiwahan.wav"></audio>
   </div>
 
@@ -246,13 +253,13 @@
       <span class="bn-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
       </span>
-      <span class="bn-label">Penganten</span>
+      <span class="bn-label">Mempelai</span>
     </a>
     <a href="#acara" class="nav-item" data-target="acara">
       <span class="bn-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
       </span>
-      <span class="bn-label">Adicara</span>
+      <span class="bn-label">Acara</span>
     </a>
     <a class="nav-item" href="#crita"><span class="bn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1z M12 6v14"/></svg></span><span class="bn-label">Crita</span></a>
     <a href="#galeri" class="nav-item" data-target="galeri">
@@ -271,6 +278,140 @@
   </nav>
 
 
+  <script>
+'use strict';
+// Isi hanya dengan data yang sudah dikonfirmasi oleh pengantin.
+const acara = {
+  akad: '2027-06-20T08:00:00+07:00',
+  whatsapp: '', // nomor penerima dengan kode negara, tanpa tanda +
+  busana: '', siaran: '', video: '', instagram: ['', ''],
+  wishlist: [] // contoh format item: {nama: '...', url: 'https://...'}
+};
+const one = selector => document.querySelector(selector);
+const all = selector => [...document.querySelectorAll(selector)];
+const tamu = new URLSearchParams(location.search).get('to')?.trim().slice(0,100);
+if (one('.open-letter')) {
+  if (tamu) {
+    one('.envelope-guest').textContent = tamu;
+    one('.open-letter').search = new URLSearchParams({to:tamu});
+  }
+} else {
+  initInvitation();
+}
+function initInvitation() {
+  const digits = all('.timer b');
+  function countdown() {
+    const t = Math.max(0, Math.floor((Date.parse(acara.akad)-Date.now())/1000));
+    [Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60]
+      .forEach((v,i)=>digits[i].textContent=String(v).padStart(2,'0'));
+    if(t) setTimeout(countdown,1000);
+  }
+  countdown();
+
+  const audio = one('audio'), play = one('.iringan button');
+  audio.hidden = true;
+  play.hidden = false;
+  function updatePlayer() {
+    play.textContent = audio.paused ? '▶' : 'Ⅱ';
+    play.setAttribute('aria-label',audio.paused?'Putar gamelan':'Jeda gamelan');
+  }
+  audio.onplay = audio.onpause = updatePlayer;
+  play.onclick = () => audio.paused ? audio.play().catch(()=>{play.textContent='!';play.title='Audio tidak tersedia'}) : audio.pause();
+
+  const links=all('.nav-item');
+  const sections=links.map(link=>document.getElementById(link.hash.slice(1)));
+  function syncNav(){
+    let current=0;
+    sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4) current=i});
+    links.forEach((link,i)=>{
+      if(i===current) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  addEventListener('scroll',syncNav,{passive:true});
+  addEventListener('resize',syncNav);
+  syncNav();
+  if('IntersectionObserver' in window){
+    const reveal=new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('enter');
+        reveal.unobserve(entry.target);
+      }
+    }),{threshold:.06});
+    all('.section-title,.lead,.ayat,.person-card,.event-card,.story-card,.gallery-item,.gift-card,.gift-delivery,.wish-form,.penutup-nama').forEach(el=>reveal.observe(el));
+  }
+  all('.gift-copy').forEach(detail=>{
+    const summary=detail.querySelector('summary'), label=summary.textContent;
+    const field=detail.querySelector('input,textarea');
+    summary.onclick=async ev=>{
+      if(detail.open)return;
+      ev.preventDefault();
+      try{
+        await navigator.clipboard.writeText(field.value);
+        summary.textContent='✓ Tersalin';
+        setTimeout(()=>summary.textContent=label,1800);
+      }catch{
+        detail.open=true;
+        field.select();
+      }
+    };
+  });
+  const photos=all('.album-view');
+  all('.foto-utuh').forEach(link=>{
+    const photo=photos.find(el=>el.querySelector('img').src===link.href);
+    if(photo?.showPopover) link.onclick=e=>{e.preventDefault();photo.showPopover()};
+  });
+  document.addEventListener('keydown',e=>{
+    const i=photos.findIndex(el=>el.matches(':popover-open'));
+    if(i>=0 && ['ArrowRight','ArrowLeft'].includes(e.key)){
+      photos[(i+photos.length+(e.key==='ArrowRight'?1:-1))%photos.length].showPopover();
+    }
+  });
+  const form=one('.wish-form'), f=form.elements;
+  if(tamu) f.asma.value=tamu;
+  f.rawuh.onchange=()=>{
+    const absent=f.rawuh.selectedIndex===3;
+    f.cacah.selectedIndex=absent?5:0;
+    f.cacah.options[5].disabled=!absent;
+    for(let i=0;i<5;i++) f.cacah.options[i].disabled=absent;
+  };
+  f.rawuh.onchange();
+  const status=form.querySelector('output');
+  if (!location.hostname.endsWith('.netlify.app') || acara.whatsapp) {
+  form.querySelector('button').textContent='Kirim melalui WhatsApp ↗';
+  if(!acara.whatsapp)status.textContent='Pilih kontak pengantin di WhatsApp untuk mengirim konfirmasi.';
+  form.onsubmit=e=>{
+    e.preventDefault();
+    const message=['Konfirmasi Pawiwahan Sekar & Bagas',f.asma.value.trim(),f.rawuh.value,f.cacah.value,f.pangestu.value.trim()].join('\n');
+    window.open('https://wa.me/'+acara.whatsapp+'?text='+encodeURIComponent(message),'_blank','noopener');
+    status.textContent='Selesaikan pengiriman di WhatsApp.';
+  };
+  }
+  function addLink(container,label,url){
+    if(!url?.startsWith('https://'))return;
+    const link=document.createElement('a');
+    Object.assign(link,{textContent:label,href:url,target:'_blank',rel:'noopener',className:'btn-outline'});
+    container.append(link);
+  }
+  if(acara.busana){
+    const p=document.createElement('p');
+    p.textContent='Tata Busana · '+acara.busana;
+    one('#acara').append(p);
+  }
+  addLink(one('#acara'),'Siaran Langsung',acara.siaran);
+  addLink(one('#galeri'),'Video Pawiwahan',acara.video);
+  all('.person-card figcaption').forEach((el,i)=>addLink(el,'Instagram',acara.instagram[i]));
+  if(acara.wishlist.length){
+    const list=document.createElement('details'),summary=document.createElement('summary');
+    summary.textContent='Wishlist Kado · '+acara.wishlist.length;
+    list.append(summary);
+    acara.wishlist.forEach(item=>addLink(list,item.nama,item.url));
+    one('#kado').append(list);
+  }
+}
+
+
+  </script>
 </body>
 </html>
 
