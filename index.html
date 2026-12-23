@@ -1,27 +1,19 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="jv">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#352219">
   <title>Pawiwahan Sekar &amp; Bagas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="undangan.css?v=20261224b">
+  <link rel="stylesheet" href="undangan.css?v=truntum-2">
 </head>
 <body class="sampul">
-  <main class="cover cover-envelope" aria-labelledby="judul">
-    <div class="envelope-scene">
-      <p class="envelope-toplabel">Serat Ulem Pawiwahan</p>
-
-      <div class="envelope" id="envelope">
-        <div class="envelope-shadow" aria-hidden="true"></div>
-        <div class="envelope-back" aria-hidden="true"></div>
-
-        <div class="envelope-letter" id="envelope-letter">
-          <div class="letter-inner">
-            <svg class="kayon kayon-small" viewBox="0 0 160 220" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <main class="front" aria-labelledby="judul">
+    <div class="front-sheet">
+      <svg class="kayon kayon-small" viewBox="0 0 160 220" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs>
                 <linearGradient id="prada" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aa7533"/><stop offset=".45" stop-color="#f3d993"/><stop offset="1" stop-color="#ad803e"/></linearGradient>
                 <g id="sulur" stroke-linecap="round">
@@ -37,75 +29,12 @@
                 <use href="#sulur"/><use href="#sulur" transform="translate(160 0) scale(-1 1)"/>
               </g>
             </svg>
-            <p class="letter-label">Pawiwahan Ageng</p>
-            <h1 id="judul">Sekar <i>&amp;</i> Bagas</h1>
-            <p class="letter-date">Ahad, 20 Juni 2027</p>
-            <p class="letter-place">Kotagede, Yogyakarta</p>
-          </div>
-        </div>
-
-        <div class="envelope-pocket" aria-hidden="true">
-          <div class="pocket-left"></div>
-          <div class="pocket-right"></div>
-          <div class="pocket-bottom"></div>
-        </div>
-
-        <div class="envelope-flap" id="envelope-flap" aria-hidden="true">
-          <div class="flap-inner"></div>
-        </div>
-
-        <div class="envelope-seal" aria-hidden="true">
-          <span>S &amp; B</span>
-        </div>
-      </div>
-
-      <div class="cover-address">
-        <p class="label">Katur dhumateng</p>
-        <p id="penerima">Rawuhing para tamu ingkang kinurmatan</p>
-      </div>
-
-      <div class="envelope-actions">
-        <button class="button envelope-btn" id="btn-open" type="button" aria-controls="envelope" aria-expanded="false">
-          <span class="btn-open-text">Bikak Undangan</span>
-          <span class="btn-close-text">Tutup Amplop</span>
-        </button>
-        <a class="button button-ghost" id="btn-enter" href="isi-undangan.html">Mlebet dhateng Undangan <span aria-hidden="true">→</span></a>
-      </div>
-      <p class="envelope-hint" id="envelope-hint">Pencet tombol kangge mbikak amplop</p>
+      <p class="eyebrow">Serat Ulem Pawiwahan</p>
+      <h1 id="judul">Sekar <i>&amp;</i> Bagas</h1>
+      <p class="front-date">Ahad, 20 Juni 2027 · Kotagede</p>
+      <div class="guest"><p class="eyebrow">Katur dhumateng</p><p>Para tamu ingkang kinurmatan</p></div>
+      <a class="open-letter" href="isi-undangan.html">Bikak serat ulem <span aria-hidden="true">→</span></a>
     </div>
   </main>
-  <script>
-    (function(){
-      var p = new URLSearchParams(location.search);
-      var to = p.get('to') || p.get('kepada');
-      if (to) { var el = document.getElementById('penerima'); if (el) el.textContent = to; }
-
-      var env = document.getElementById('envelope');
-      var btn = document.getElementById('btn-open');
-      var hint = document.getElementById('envelope-hint');
-      var enter = document.getElementById('btn-enter');
-      if (!env || !btn) return;
-
-      function setState(open) {
-        env.classList.toggle('is-open', open);
-        btn.classList.toggle('is-open', open);
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        if (hint) hint.textContent = open ? 'Amplop sampun kabikak. Mangga mlebet.' : 'Pencet tombol kangge mbikak amplop';
-        if (enter) enter.classList.toggle('is-visible', open);
-      }
-
-      btn.addEventListener('click', function(){
-        setState(!env.classList.contains('is-open'));
-      });
-
-      // allow clicking seal too
-      var seal = env.querySelector('.envelope-seal');
-      if (seal) seal.addEventListener('click', function(){ setState(!env.classList.contains('is-open')); });
-    })();
-  </script>
 </body>
 </html>
-
-
-
-
