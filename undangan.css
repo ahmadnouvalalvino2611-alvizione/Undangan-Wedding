@@ -518,7 +518,7 @@ button { cursor: pointer; }
 .hero .eyebrow,.family .eyebrow{display:flex;align-items:center;justify-content:center;gap:14px;font-size:.65rem}
 .hero .eyebrow:before,.hero .eyebrow:after,.family .eyebrow:before,.family .eyebrow:after{content:"";width:44px;border-top:1px solid var(--line)}
 .hero .hero-photo{width:clamp(128px,20svh,205px);margin:clamp(20px,3svh,36px) auto 20px;overflow:visible;position:relative;border-bottom:0;box-shadow:0 -4px 26px #c18a321a}
-.hero-photo a{display:block;border-radius:inherit;overflow:hidden}
+.hero-photo a, .hero-photo > button.foto-utuh{display:block;border-radius:inherit;overflow:hidden}
 .hero-photo figcaption{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);background:#21170e;border:1px solid #a48850;border-radius:30px;color:var(--gold);font:500 8px var(--sans);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;padding:4px 12px}
 .hero h1{font-size:clamp(2rem,min(9.5vw,6.8svh),4.4rem);line-height:1.12;text-wrap:balance}
 .hero h1 .amp{margin:.34em auto}
