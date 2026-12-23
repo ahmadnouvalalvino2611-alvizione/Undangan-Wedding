@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="undangan.css?v=20261223">
+  <link rel="stylesheet" href="undangan.css?v=20261223b">
 </head>
 <body class="isi-undangan" id="top">
   <header class="site-header">
@@ -32,6 +32,19 @@
         <h1 id="pasangan">Sekar Ayuningtyas <span class="amp">&amp;</span> Bagas Pradipta</h1>
         <p class="hero-date"><time datetime="2027-06-20">Ahad, 20 Juni 2027</time></p>
         <p class="hero-place">Kotagede, Yogyakarta</p>
+
+        <div class="hero-countdown" aria-label="Hitung mundur dhateng pahargyan">
+          <p class="countdown-label">Ngantos dumugi dinten pahargyan</p>
+          <div class="countdown" id="hitung-mundur" data-target="2027-06-20T08:00:00+07:00">
+            <div class="countdown-box"><span id="cd-hari">--</span><small>Dinten</small></div>
+            <div class="countdown-box"><span id="cd-jam">--</span><small>Jam</small></div>
+            <div class="countdown-box"><span id="cd-menit">--</span><small>Menit</small></div>
+            <div class="countdown-box"><span id="cd-detik">--</span><small>Detik</small></div>
+          </div>
+          <p class="countdown-note" id="cd-catatan">Mangga dipunantos rawuhipun para tamu</p>
+        </div>
+
+        <a class="hero-save" href="#acara">Simpen Tanggal</a>
         <div class="scroll-hint" aria-hidden="true"><span></span></div>
       </div>
     </section>
@@ -79,15 +92,6 @@
       <p class="eyebrow" lang="jv">Pengetan Dinten</p>
       <h2 class="section-title" id="judul-acara">Reroncening Adicara</h2>
       <p class="lead">Kanthi suka cita, kula kekalih ngaturi rawuh panjenengan wonten ing adicara ingkang badhe kalampahaken:</p>
-
-      <p class="countdown-label">Ngantos dumugi dinten pahargyan</p>
-      <div class="countdown" id="hitung-mundur" aria-label="Hitung mundur menuju pahargyan" data-target="2027-06-20T08:00:00+07:00">
-        <div class="countdown-box"><span id="cd-hari">--</span><small>Dinten</small></div>
-        <div class="countdown-box"><span id="cd-jam">--</span><small>Jam</small></div>
-        <div class="countdown-box"><span id="cd-menit">--</span><small>Menit</small></div>
-        <div class="countdown-box"><span id="cd-detik">--</span><small>Detik</small></div>
-      </div>
-      <p class="countdown-note" id="cd-catatan">Mangga dipunantos rawuhipun para tamu</p>
 
       <div class="events">
         <article class="event-card">
@@ -358,6 +362,7 @@
   </script>
 </body>
 </html>
+
 
 
 
