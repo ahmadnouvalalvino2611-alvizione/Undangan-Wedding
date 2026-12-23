@@ -486,3 +486,40 @@ body:has(#kado:target) .bottom-nav a[href="#kado"] { color: var(--gold); }
 body:has(#kado:target) .bottom-nav a[href="#kado"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
 body:has(#ucapan:target) .bottom-nav a[href="#ucapan"] { color: var(--gold); }
 body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; position: absolute; bottom: 2px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+/* Galeri tetep ing kaca ingkang sami. */
+.album-thumb { width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.album-view {
+  margin: auto; padding: .65rem; max-width: 94vw; max-height: 93svh;
+  background: var(--bg-card); color: var(--paper); border: 1px solid var(--line); border-radius: .7rem;
+}
+.album-view::backdrop { background: rgb(16 10 7 / 88%); }
+.gallery-item .album-view img {
+  width: auto; height: auto; max-width: 85vw; max-height: 72svh; min-height: 0;
+  object-fit: contain; filter: none; transform: none;
+}
+.album-view > div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: .5rem; }
+.album-view button { color: var(--gold); background: transparent; border: 1px solid var(--line); padding: .5rem 1rem; border-radius: 2rem; }
+
+@view-transition { navigation: auto; }
+@keyframes fold-away {
+  to { opacity: 0; transform: perspective(1000px) rotateX(-12deg) translateY(-2rem) scale(.94); }
+}
+@keyframes unfold-letter {
+  from { opacity: 0; transform: translateY(1rem); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sampul .front-sheet { view-transition-name: serat; }
+  ::view-transition-old(serat) { transform-origin: center top; animation: fold-away .4s ease-in both; }
+  .hero-inner { animation: unfold-letter .65s ease-out both; }
+  @supports (animation-timeline: view()) {
+    :is(.section-title, .ayat, .person-card, .event-card, .story-card, .gallery-item, .gift-card, .wish-form) {
+      animation: unfold-letter 1s ease-out backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none; }
+}
