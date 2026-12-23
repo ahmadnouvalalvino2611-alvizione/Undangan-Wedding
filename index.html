@@ -40,7 +40,18 @@ a:hover{background:#ffe1a9}
 @keyframes slide{to{transform:translateY(-78%)}}
 @keyframes move{to{transform:translateY(28%)}}
 @keyframes fade{to{opacity:0;transform:scale(1.08)}}
-body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#190a0333,#190a0344),url("melati.png") center/cover no-repeat}@media(orientation:portrait){body:before{background-size:100% 100%,115% 100%}}</style>
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#190a0333,#190a0344),url("melati.png") center/cover no-repeat}@media(orientation:portrait){body:before{background-size:100% 100%,115% 100%}}
+body:before{background-image:radial-gradient(ellipse at center,#180d07e6 0%,#24120899 48%,#160a0222),url("melati.png")}
+main:before{border:1px solid #edcc8c80;outline:1px solid #edcc8c40;outline-offset:5px;border-radius:42px}
+main{padding-inline:23px;text-shadow:0 2px 12px #170a03}
+.label{display:flex;align-items:center;gap:13px}
+.label:before,.label:after{content:"";width:clamp(14px,6vw,48px);border-top:1px solid #e2bb76aa}
+h1{font-style:italic;font-size:clamp(38px,11vw,86px);line-height:1.1}
+.date{letter-spacing:.05em;font-size:clamp(15px,4vw,21px)}
+.mail{width:min(76vw,420px,53svh);text-shadow:none}
+.seal{background:radial-gradient(circle at 34% 25%,#b14c36,#7b211a 55%,#44140d);color:#ffe1a3;border-color:#cf8761;box-shadow:0 5px 9px #42150ea6,inset 0 0 0 3px #611611}
+a{text-shadow:none;background:linear-gradient(110deg,#ffeac1,#dfb16a);box-shadow:0 6px 24px #190b0577,inset 0 0 0 1px #ffe8be}
+</style>
 </head>
 <body>
 <main>
@@ -54,7 +65,7 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradi
 </div>
 <p class="label">Katur dhumateng</p>
 <p class="guest">Para tamu ingkang kinurmatan</p>
-<a href="isi-undangan.html?v=2"><svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M2 3L10 9L18 3"/></svg>Buka Undangan</a>
+<a href="isi-undangan.html?v=3"><svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M2 3L10 9L18 3"/></svg>Buka Undangan</a>
 </main>
 <script>
 const link = document.querySelector('a');
