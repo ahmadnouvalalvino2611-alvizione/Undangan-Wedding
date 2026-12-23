@@ -1,14 +1,14 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="jv">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#352219">
   <title>Pawiwahan Sekar &amp; Bagas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="undangan.css?v=20261224c">
+  <link rel="stylesheet" href="undangan.css?v=truntum-2">
 </head>
 <body class="isi-undangan" id="top">
   <header class="site-header">
@@ -33,18 +33,7 @@
         <p class="hero-date"><time datetime="2027-06-20">Ahad, 20 Juni 2027</time></p>
         <p class="hero-place">Kotagede, Yogyakarta</p>
 
-        <div class="hero-countdown" aria-label="Hitung mundur dhateng pahargyan">
-          <p class="countdown-label">Ngantos dumugi dinten pahargyan</p>
-          <div class="countdown" id="hitung-mundur" data-target="2027-06-20T08:00:00+07:00">
-            <div class="countdown-box"><span id="cd-hari">--</span><small>Dinten</small></div>
-            <div class="countdown-box"><span id="cd-jam">--</span><small>Jam</small></div>
-            <div class="countdown-box"><span id="cd-menit">--</span><small>Menit</small></div>
-            <div class="countdown-box"><span id="cd-detik">--</span><small>Detik</small></div>
-          </div>
-          <p class="countdown-note" id="cd-catatan">Mangga dipunantos rawuhipun para tamu</p>
-        </div>
-
-        <a class="hero-save" href="#acara">Simpen Tanggal</a>
+        <a class="hero-save" href="#acara">Pirsani adicara</a>
         <div class="scroll-hint" aria-hidden="true"><span></span></div>
       </div>
     </section>
@@ -180,39 +169,24 @@
       <p class="eyebrow" lang="jv">Pangestu &amp; Ulem</p>
       <h2 class="section-title" id="judul-ucapan">Pangestu &amp; Donga</h2>
       <p class="lead">Mugi kersa paring donga pangestu saha atur panuwun kagem kula kekalih. Rawuhing para tamu sanget kula ajeng-ajeng.</p>
-      <form class="wish-form" id="wish-form">
-        <label class="field"><span>Asma</span><input type="text" id="wish-name" name="name" placeholder="Asma panjenengan" required></label>
-        <label class="field"><span>Pesthi Rawuh</span>
-          <select id="wish-attend" name="attend">
-            <option value="Badhé Rawuh">Badhé Rawuh</option>
-            <option value="Insya Allah Rawuh">Insya Allah Rawuh</option>
-            <option value="Dereng Pesthi">Dereng Pesthi</option>
-            <option value="Mboten Saged Rawuh">Mboten Saged Rawuh</option>
-          </select>
-        </label>
-        <label class="field"><span>Atur Pangestu</span><textarea id="wish-message" name="message" rows="4" placeholder="Tulisen donga saha pangestu..." required></textarea></label>
-        <button type="submit" class="btn-primary">Kintun Pangestu</button>
-      </form>
-      <div class="wish-list" id="wish-list" aria-live="polite"></div>
+      <blockquote class="blessing">Mugi tansah rukun ing manah, guyub ing griya, saha bebarengan ing saben lampah.</blockquote>
     </section>
 
     <!-- HADIAH -->
     <section class="paper hadiah" aria-labelledby="judul-hadiah">
       <p class="eyebrow" lang="jv">Tandha Tresna</p>
-      <h2 class="section-title" id="judul-hadiah">Tanda Kasih</h2>
+      <h2 class="section-title" id="judul-hadiah">Tandha Asih</h2>
       <p class="lead">Pangestu panjenengan punika sampun dados kanugrahan ingkang paling ageng. Nanging menawi kersa paring tandha tresna, saged lumantar:</p>
       <div class="gift-cards">
         <div class="gift-card">
           <p class="gift-bank">BCA</p>
           <p class="gift-number" id="rek1">1234567890</p>
           <p class="gift-name">a.n. Sekar Ayuningtyas</p>
-          <button class="btn-copy" data-copy="1234567890" type="button">Salin Nomer</button>
         </div>
         <div class="gift-card">
           <p class="gift-bank">BNI</p>
           <p class="gift-number" id="rek2">0987654321</p>
           <p class="gift-name">a.n. Bagas Pradipta</p>
-          <button class="btn-copy" data-copy="0987654321" type="button">Salin Nomer</button>
         </div>
       </div>
     </section>
@@ -269,97 +243,7 @@
     </a>
   </nav>
 
-  <script>
-  (function () {
-    // Bottom nav active state (scroll-spy) + responsive click
-    var navItems = Array.prototype.slice.call(document.querySelectorAll('.bottom-nav .nav-item'));
-    var sections = navItems.map(function (a) { return document.getElementById(a.getAttribute('data-target')); }).filter(Boolean);
-    function setActive(id) {
-      navItems.forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-target') === id); });
-    }
-    navItems.forEach(function (a) {
-      a.addEventListener('click', function () { setActive(a.getAttribute('data-target')); });
-    });
-    function onScroll() {
-      var offset = window.innerHeight * 0.35;
-      var current = 'top';
-      sections.forEach(function (sec) {
-        var r = sec.getBoundingClientRect();
-        if (r.top <= offset && r.bottom > offset) current = sec.id;
-      });
-      if (window.scrollY < window.innerHeight * 0.5) current = 'top';
-      setActive(current);
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
 
-    // Countdown
-    var el = document.getElementById('hitung-mundur');
-    if (el) {
-      var target = new Date(el.getAttribute('data-target')).getTime();
-      var ids = ['cd-hari', 'cd-jam', 'cd-menit', 'cd-detik'];
-      function pad(n) { return n < 10 ? '0' + n : String(n); }
-      function tick() {
-        var diff = target - Date.now();
-        if (diff <= 0) {
-          ids.forEach(function (id) { document.getElementById(id).textContent = '00'; });
-          var note = document.getElementById('cd-catatan');
-          if (note) note.textContent = 'Dinten pahargyan sampun rawuh. Sugeng rawuh para tamu.';
-          clearInterval(timer);
-          return;
-        }
-        var s = Math.floor(diff / 1000);
-        var vals = [Math.floor(s / 86400), Math.floor((s % 86400) / 3600), Math.floor((s % 3600) / 60), s % 60];
-        ids.forEach(function (id, i) { document.getElementById(id).textContent = pad(vals[i]); });
-      }
-      tick();
-      var timer = setInterval(tick, 1000);
-    }
-
-    // Copy rekening
-    document.querySelectorAll('.btn-copy').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var text = btn.getAttribute('data-copy');
-        if (navigator.clipboard) {
-          navigator.clipboard.writeText(text).then(function () { btn.textContent = 'Kasalin!'; setTimeout(function(){ btn.textContent = 'Salin Nomer'; }, 1500); });
-        } else {
-          var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); document.body.removeChild(t);
-          btn.textContent = 'Kasalin!'; setTimeout(function(){ btn.textContent = 'Salin Nomer'; }, 1500);
-        }
-      });
-    });
-
-    // Wishes (localStorage)
-    var KEY = 'wishes-sekar-bagas';
-    function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch(e) { return []; } }
-    function save(list) { localStorage.setItem(KEY, JSON.stringify(list)); }
-    function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
-    function render() {
-      var list = load();
-      var wrap = document.getElementById('wish-list');
-      if (!list.length) { wrap.innerHTML = '<p class="wish-empty">Dereng wonten atur pangestu. Mangga dados ingkang sepisan.</p>'; return; }
-      wrap.innerHTML = list.slice().reverse().map(function(w){
-        return '<div class="wish-item"><div class="wish-head"><strong>'+escapeHtml(w.name)+'</strong><span class="wish-badge">'+escapeHtml(w.attend)+'</span></div><p>'+escapeHtml(w.message)+'</p></div>';
-      }).join('');
-    }
-    var form = document.getElementById('wish-form');
-    if (form) {
-      form.addEventListener('submit', function(e){
-        e.preventDefault();
-        var name = document.getElementById('wish-name').value.trim();
-        var attend = document.getElementById('wish-attend').value;
-        var message = document.getElementById('wish-message').value.trim();
-        if (!name || !message) return;
-        var list = load();
-        list.push({ name: name, attend: attend, message: message, at: new Date().toISOString() });
-        save(list);
-        form.reset();
-        render();
-      });
-      render();
-    }
-  })();
-  </script>
 </body>
 </html>
 
