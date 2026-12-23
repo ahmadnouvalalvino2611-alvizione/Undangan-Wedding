@@ -30,7 +30,7 @@ body {
   font-family: var(--sans);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 img { max-width: 100%; display: block; height: auto; }
 a { color: inherit; }
@@ -138,7 +138,7 @@ button { cursor: pointer; }
 @keyframes scrollDot { 0% { opacity:1; transform: translateY(0);} 100% { opacity:0; transform: translateY(14px);} }
 
 /* Section base */
-.paper { padding: clamp(56px, 8vw, 96px) 20px; text-align: center; position: relative; overflow: hidden; }
+.paper { padding: clamp(56px, 8vw, 96px) 20px; text-align: center; position: relative; overflow: clip; }
 .paper::before {
   content:""; position:absolute; inset:0;
   background-image: var(--batik); background-size: 34px 34px; opacity: .09; pointer-events:none;
@@ -509,15 +509,19 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
   from { opacity: 0; transform: translateY(1rem); }
   to { opacity: 1; transform: none; }
 }
+@keyframes reveal-on-scroll {
+  from { opacity: 0; translate: 0 2.5rem; }
+  to { opacity: 1; translate: 0 0; }
+}
 @media (prefers-reduced-motion: no-preference) {
   .paper-flap { view-transition-name: tutup-amplop; }
   ::view-transition-old(tutup-amplop) { transform-origin: center top; animation: fold-away .65s ease-in-out both; }
   .hero-inner { animation: unfold-letter .65s ease-out both; }
-  @supports (animation-timeline: view()) {
+  @supports (animation-timeline: view()) and (animation-range: cover 0% cover 24%) {
     :is(.section-title, .paper > .lead, .ayat, .person-card, .event-card, .story-card, .gallery-item, .gift-card, .gift-delivery, .wish-form, .penutup-nama) {
-      animation: unfold-letter 1s ease-out backwards;
+      animation: reveal-on-scroll auto linear both;
       animation-timeline: view();
-      animation-range: entry 0% entry 65%;
+      animation-range: cover 0% cover 24%;
     }
   }
 }
