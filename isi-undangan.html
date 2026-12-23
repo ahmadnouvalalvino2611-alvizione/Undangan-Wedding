@@ -167,9 +167,27 @@
     <!-- UCAPAN & DOA / RSVP -->
     <section id="ucapan" class="paper ucapan" aria-labelledby="judul-ucapan">
       <p class="eyebrow" lang="jv">Pangestu &amp; Ulem</p>
-      <h2 class="section-title" id="judul-ucapan">Pangestu &amp; Donga</h2>
+      <h2 class="section-title" id="judul-ucapan">Konfirmasi Rawuh &amp; Donga</h2>
       <p class="lead">Mugi kersa paring donga pangestu saha atur panuwun kagem kula kekalih. Rawuhing para tamu sanget kula ajeng-ajeng.</p>
-      <blockquote class="blessing">Mugi tansah rukun ing manah, guyub ing griya, saha bebarengan ing saben lampah.</blockquote>
+      <form class="wish-form" name="konfirmasi-rawuh" method="post" data-netlify="true">
+        <input type="hidden" name="form-name" value="konfirmasi-rawuh">
+        <label class="field"><span>Asma panjenengan</span>
+          <input name="asma" autocomplete="name" placeholder="Asma jangkep" required maxlength="100">
+        </label>
+        <label class="field"><span>Kasagahan rawuh</span>
+          <select name="rawuh" required>
+            <option value="">Mangga milih</option>
+            <option>Saged rawuh</option><option>Dereng mesthi</option><option>Boten saged rawuh</option>
+          </select>
+        </label>
+        <label class="field"><span>Cacahipun tamu</span>
+          <select name="cacah"><option>1 tiyang</option><option>2 tiyang</option><option>3 tiyang</option><option>4 tiyang</option><option>5 tiyang</option><option>0 — boten rawuh</option></select>
+        </label>
+        <label class="field"><span>Donga saha pangestu</span>
+          <textarea name="pangestu" rows="3" maxlength="1000" placeholder="Sumangga nyerat pangestu kanggé penganten kekalih…"></textarea>
+        </label>
+        <button class="btn-primary" type="submit">Kintun konfirmasi saha donga</button>
+      </form>
     </section>
 
     <!-- HADIAH -->
