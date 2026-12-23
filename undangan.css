@@ -446,3 +446,18 @@ button { cursor: pointer; }
 @media (max-width: 600px) { .hero { padding-block: 5rem 3rem; } }.wish-form { max-width: 38rem; background: var(--bg-card); border-color: var(--line); }
 .wish-form .field span { color: var(--gold); }
 .wish-form .btn-primary { width: 100%; min-height: 44px; font-family: var(--serif); font-size: 1rem; }
+
+/* Satu motif yang sama, berhadapan pada dua sudut sampul. */
+.front { position: relative; isolation: isolate; }
+.front::before, .front::after {
+  content: "";
+  position: absolute;
+  width: clamp(3.2rem, 10vw, 8rem);
+  aspect-ratio: 1;
+  background: url("ornamen-sudut.png") left bottom / 100% auto no-repeat;
+  clip-path: inset(6% 0 0);
+  mix-blend-mode: lighten;
+  pointer-events: none;
+}
+.front::before { top: 0; left: 0; }
+.front::after { bottom: 0; right: 0; transform: rotate(180deg); }
