@@ -577,16 +577,21 @@ body:has(#ucapan:target) .bottom-nav a[href="#ucapan"]::after { content: ""; pos
     border-radius: 50%;
     background: #211811;
   }
-  .iringan::-webkit-media-controls-panel {
+  .iringan audio {
+    display: block;
+    width: 300px;
+    height: 46px;
+  }
+  .iringan audio::-webkit-media-controls-panel {
     padding: 0;
-    justify-content: center;
+    justify-content: flex-start;
     background: #211811;
   }
-  .iringan::-webkit-media-controls-play-button { flex: 1; cursor: pointer; }
-  .iringan::-webkit-media-controls-current-time-display,
-  .iringan::-webkit-media-controls-time-remaining-display,
-  .iringan::-webkit-media-controls-timeline,
-  .iringan::-webkit-media-controls-mute-button,
-  .iringan::-webkit-media-controls-volume-slider,
-  .iringan::-webkit-media-controls-overflow-button { display: none; }
+  .iringan audio::-webkit-media-controls-play-button {
+    flex: 0 0 46px;
+    height: 46px;
+    cursor: pointer;
+    filter: sepia(1) saturate(2);
+  }
+  .iringan:focus-within { outline: 2px solid var(--gold); outline-offset: 2px; }
 }
