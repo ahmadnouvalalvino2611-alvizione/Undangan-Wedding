@@ -11,15 +11,7 @@
   <link rel="stylesheet" href="undangan.css?v=truntum-2">
 </head>
 <body class="isi-undangan" id="top">
-  <header class="site-header">
-    <a class="monogram" href="index.html" aria-label="Wangsul dhateng samak">S &amp; B</a>
-    <nav aria-label="Perangan serat ulem">
-      <a href="#mempelai">Penganten</a>
-      <a href="#acara">Adicara</a>
-      <a href="#galeri">Galeri</a>
-      <a href="#ucapan">Pangestu</a>
-    </nav>
-  </header>
+
 
   <main>
     <!-- HERO -->
@@ -113,7 +105,7 @@
     </section>
 
     <!-- CERITA CINTA -->
-    <section class="paper cerita" aria-labelledby="judul-cerita">
+    <section id="crita" class="paper cerita" aria-labelledby="judul-cerita">
       <p class="eyebrow" lang="jv">Cariyos Tresna</p>
       <h2 class="section-title" id="judul-cerita">Lelampahan Kula Kekalih</h2>
       <ol class="story-timeline">
@@ -158,9 +150,9 @@
       <h2 class="section-title" id="judul-galeri">Galeri Foto</h2>
       <p class="lead">Setitik kenangan ing lelampahan kula kekalih.</p>
       <div class="gallery-grid">
-        <figure class="gallery-item wide"><a class="foto-utuh" href="sekar-bagas.webp"><img src="sekar-bagas.webp" alt="Sekar lan Bagas sesarengan" loading="lazy"></a></figure>
-        <figure class="gallery-item"><a class="foto-utuh" href="sekar.webp"><img src="sekar.webp" alt="Sekar" loading="lazy"></a></figure>
-        <figure class="gallery-item"><a class="foto-utuh" href="bagas.webp"><img src="bagas.webp" alt="Bagas" loading="lazy"></a></figure>
+        <figure class="gallery-item wide"><button type="button" class="album-thumb" popovertarget="foto-sekar-bagas" aria-label="Pirsani foto Sekar saha Bagas"><img src="sekar-bagas.webp" alt="Sekar lan Bagas sesarengan" loading="lazy"></button><div popover id="foto-sekar-bagas" class="album-view"><img src="sekar-bagas.webp" alt="Sekar saha Bagas" loading="lazy"><div><span>Sekar saha Bagas</span><button type="button" popovertarget="foto-sekar-bagas" popovertargetaction="hide">Tutup</button></div></div></figure>
+        <figure class="gallery-item"><button type="button" class="album-thumb" popovertarget="foto-sekar" aria-label="Pirsani foto Sekar Ayuningtyas"><img src="sekar.webp" alt="Sekar" loading="lazy"></button><div popover id="foto-sekar" class="album-view"><img src="sekar.webp" alt="Sekar Ayuningtyas" loading="lazy"><div><span>Sekar Ayuningtyas</span><button type="button" popovertarget="foto-sekar" popovertargetaction="hide">Tutup</button></div></div></figure>
+        <figure class="gallery-item"><button type="button" class="album-thumb" popovertarget="foto-bagas" aria-label="Pirsani foto Bagas Pradipta"><img src="bagas.webp" alt="Bagas" loading="lazy"></button><div popover id="foto-bagas" class="album-view"><img src="bagas.webp" alt="Bagas Pradipta" loading="lazy"><div><span>Bagas Pradipta</span><button type="button" popovertarget="foto-bagas" popovertargetaction="hide">Tutup</button></div></div></figure>
       </div>
     </section>
 
@@ -191,22 +183,34 @@
     </section>
 
     <!-- HADIAH -->
-    <section class="paper hadiah" aria-labelledby="judul-hadiah">
+    <section id="kado" class="paper hadiah" aria-labelledby="judul-hadiah">
       <p class="eyebrow" lang="jv">Tandha Tresna</p>
-      <h2 class="section-title" id="judul-hadiah">Tandha Asih</h2>
+      <h2 class="section-title" id="judul-hadiah">Bebungah Pawiwahan</h2>
       <p class="lead">Pangestu panjenengan punika sampun dados kanugrahan ingkang paling ageng. Nanging menawi kersa paring tandha tresna, saged lumantar:</p>
       <div class="gift-cards">
         <div class="gift-card">
           <p class="gift-bank">BCA</p>
           <p class="gift-number" id="rek1">1234567890</p>
           <p class="gift-name">a.n. Sekar Ayuningtyas</p>
+          <details class="gift-copy"><summary>Salin nomer</summary><label>Pilih nomer, lajeng salin<input readonly value="1234567890"></label></details>
         </div>
         <div class="gift-card">
           <p class="gift-bank">BNI</p>
           <p class="gift-number" id="rek2">0987654321</p>
           <p class="gift-name">a.n. Bagas Pradipta</p>
+          <details class="gift-copy"><summary>Salin nomer</summary><label>Pilih nomer, lajeng salin<input readonly value="0987654321"></label></details>
+        </div>
+        <div class="gift-card gift-wallet">
+          <p class="gift-bank">E-wallet</p>
+          <p class="gift-name">Nomer dompet digital dereng kacawisaken.</p>
         </div>
       </div>
+      <aside class="gift-delivery">
+        <h3>Kado fisik</h3>
+        <p>Menawi kersa ngaturaken bebungah nalika pahargyan, sumangga dipunbekta dhateng pendhapa.</p>
+        <address>Pendhapa Kajengan, RW 10, Prenggan, Kotagede, Kota Yogyakarta</address>
+        <details class="gift-copy"><summary>Salin alamat</summary><label>Pilih alamat, lajeng salin<textarea readonly rows="2">Pendhapa Kajengan, RW 10, Prenggan, Kotagede, Kota Yogyakarta</textarea></label></details>
+      </aside>
     </section>
 
     <!-- PENUTUP -->
@@ -219,6 +223,9 @@
       <p class="penutup-keluarga">Sakloron Kulawarga Ageng<br>Bapak Wiratama &amp; Ibu Raras<br>Bapak Pranata &amp; Ibu Wening</p>
     </section>
   </main>
+  <div class="iringan">
+    <audio controls loop preload="auto" aria-label="Iringan gamelan pawiwahan" title="Iringan gamelan" src="iringan-pawiwahan.wav"></audio>
+  </div>
 
   <footer class="site-footer">
     <p class="footer-names">Sekar &amp; Bagas</p>
@@ -226,14 +233,14 @@
     <p class="footer-made">Damel kanthi tresna</p>
   </footer>
 
-  <p class="kembali"><a href="#top">Wangsul minggah ↑</a></p>
+  <p class="kembali"><a href="index.html">Wangsul dhateng samak</a> · <a href="#top">Wangsul minggah ↑</a></p>
 
-  <nav class="bottom-nav" aria-label="Navigasi cepat">
+  <nav class="bottom-nav" aria-label="Pérangan serat ulem">
     <a href="#top" class="nav-item" data-target="top">
       <span class="bn-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
       </span>
-      <span class="bn-label">Pangiring</span>
+      <span class="bn-label">Bebuka</span>
     </a>
     <a href="#mempelai" class="nav-item" data-target="mempelai">
       <span class="bn-icon" aria-hidden="true">
@@ -247,17 +254,19 @@
       </span>
       <span class="bn-label">Adicara</span>
     </a>
+    <a class="nav-item" href="#crita"><span class="bn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1z M12 6v14"/></svg></span><span class="bn-label">Crita</span></a>
     <a href="#galeri" class="nav-item" data-target="galeri">
       <span class="bn-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
       </span>
       <span class="bn-label">Galeri</span>
     </a>
+    <a class="nav-item" href="#kado"><span class="bn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C4 8 5 1 9 4z M12 8c8 0 7-7 3-4z"/></svg></span><span class="bn-label">Kado</span></a>
     <a href="#ucapan" class="nav-item" data-target="ucapan">
       <span class="bn-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
       </span>
-      <span class="bn-label">Pangestu</span>
+      <span class="bn-label">Rawuh</span>
     </a>
   </nav>
 
