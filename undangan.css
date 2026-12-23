@@ -671,18 +671,21 @@ button { cursor: pointer; }
   width: 100%;
   padding: 13px 14px;
   border-radius: 8px;
-  border: 1px solid rgba(230,201,137,.28);
-  background: #f8f2e7;
-  color: #2f2118;
+  border: 1px solid rgba(230,201,137,.3);
+  background: #2b1d16;
+  color: #f3e6cc;
   font-size: .92rem;
   outline: none;
   transition: border-color .2s, box-shadow .2s;
 }
+.field input::placeholder,
+.field textarea::placeholder { color: #a08b6f; }
+.field select option { background: #2b1d16; color: #f3e6cc; }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  border-color: #caa86a;
-  box-shadow: 0 0 0 3px rgba(202,168,106,.18);
+  border-color: #d4b06a;
+  box-shadow: 0 0 0 3px rgba(202,168,106,.14);
 }
 .field textarea { resize: vertical; min-height: 120px; }
 .btn-primary {
