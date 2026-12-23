@@ -121,7 +121,7 @@ button { cursor: pointer; }
   margin-top: .5rem;
   padding: 12px 28px;
   background: linear-gradient(110deg, #f6dfa4, #d6ae6f);
-  color: #3a2618;
+  color: #fbf0d2;
   font-family: var(--sans);
   font-size: .82rem;
   font-weight: 700;
@@ -132,7 +132,7 @@ button { cursor: pointer; }
   border: 1px solid #e8d09a;
   transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
 }
-.button:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.25); background: #f8e8be; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.25); background: #ecd48e; }
 .button span { margin-left: 8px; }
 
 /* ========== HALAMAN ISI ========== */
@@ -1038,7 +1038,7 @@ button { cursor: pointer; }
   font-weight: 700;
   letter-spacing: .22em;
   text-transform: uppercase;
-  color: #7a5a2a;
+  color: #d8c28a;
   margin-bottom: 6px;
 }
 .envelope-letter h1 {
@@ -1046,22 +1046,22 @@ button { cursor: pointer; }
   font-size: clamp(2rem, 5vw, 3.2rem);
   font-weight: 500;
   line-height: 1.05;
-  color: #3a2618;
+  color: #fbf0d2;
   margin: 0 0 10px;
 }
-.envelope-letter h1 i { color: #a07835; font-style: italic; }
+.envelope-letter h1 i { color: #e6c989; font-style: italic; }
 .letter-date {
   font-family: var(--sans);
   font-size: .72rem;
   letter-spacing: .12em;
-  color: #5a422e;
+  color: #e6d6b8;
   margin-bottom: 2px;
 }
 .letter-place {
   font-family: var(--serif);
   font-size: 1rem;
   font-style: italic;
-  color: #7a5a2a;
+  color: #d8c28a;
 }
 
 /* Pocket (front) */
@@ -1234,3 +1234,7 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   .envelope-flap, .envelope-letter, .envelope-seal, .button-ghost { transition: none; }
 }
+
+
+
+
