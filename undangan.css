@@ -424,7 +424,7 @@ button { cursor: pointer; }
   position: absolute;
   width: clamp(3.2rem, 10vw, 8rem);
   aspect-ratio: 1;
-  background: url("ornamen-sudut.png") left bottom / 100% auto no-repeat;
+  background: url("src/ornamen-sudut.webp") left bottom / 100% auto no-repeat;
   clip-path: inset(6% 0 0);
   mix-blend-mode: lighten;
   pointer-events: none;
@@ -570,8 +570,8 @@ body:has(#kado:target) .bottom-nav a[href='#kado']{color:#ffd997}
 body:has(#ucapan:target) .bottom-nav a[href='#ucapan']{color:#ffd997}
 
 /* Latar pendhapa */
-:root{--taman:url("taman.png?v=2")}
-@media(orientation:portrait){:root{--taman:url("tegak.png?v=2")}}
+:root{--taman:url("src/taman.webp?v=2")}
+@media(orientation:portrait){:root{--taman:url("src/tegak.webp?v=2")}}
 .sampul .front,.isi-undangan .penutup{
  background:linear-gradient(#2f170d55,#23110980),var(--taman) center/100% 100% no-repeat,#75472e;
  background-blend-mode:normal,luminosity;
