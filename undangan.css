@@ -447,9 +447,9 @@ button { cursor: pointer; }
 .wish-form .field span { color: var(--gold); }
 .wish-form .btn-primary { width: 100%; min-height: 44px; font-family: var(--serif); font-size: 1rem; }
 
-/* Satu motif yang sama, berhadapan pada dua sudut sampul. */
+/* Ornamen sudut untuk sampul dan halaman isi. */
 .front { position: relative; isolation: isolate; }
-.front::before, .front::after {
+:is(.front, .isi-undangan)::before, :is(.front, .isi-undangan)::after {
   content: "";
   position: absolute;
   width: clamp(3.2rem, 10vw, 8rem);
@@ -459,5 +459,10 @@ button { cursor: pointer; }
   mix-blend-mode: lighten;
   pointer-events: none;
 }
-.front::before { top: 0; left: 0; }
-.front::after { bottom: 0; right: 0; transform: rotate(180deg); }
+:is(.front, .isi-undangan)::before { top: 0; left: 0; }
+:is(.front, .isi-undangan)::after { bottom: 0; right: 0; transform: rotate(180deg); }
+.isi-undangan::before, .isi-undangan::after {
+  position: fixed;
+  z-index: 4;
+  width: clamp(2rem, 6vw, 5rem);
+}
