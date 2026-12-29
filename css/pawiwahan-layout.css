@@ -1,0 +1,40 @@
+.portrait-panel { display: none; }
+.isi-undangan .hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../src/melati.webp") center / 100% 100% no-repeat;
+  opacity: .55;
+  pointer-events: none;
+}
+.isi-undangan .hero-inner { position: relative; }
+@media (min-width: 901px) {
+  body { --reading-width: clamp(390px,34vw,540px); margin: 0 0 0 auto; width: var(--reading-width); }
+  .portrait-panel {
+    position: fixed; inset: 0 var(--reading-width) 0 0; display: grid; align-items: end;
+    padding: clamp(32px,5vw,88px); text-align: center; color: #fff6df;
+    background: linear-gradient(0deg, #180b04f5, #24100699 24%, transparent 55%),
+      url("../src/sekar-bagas.webp") center 22% / cover no-repeat;
+    border-right: 2px solid #c9a84c;
+  }
+  .portrait-panel::before { content: ""; position: absolute; inset: 18px; border: 1px solid #e7cd8780; pointer-events: none; }
+  .portrait-caption { position: relative; }
+  .portrait-caption span { font: 500 12px/1.7 "Plus Jakarta Sans",sans-serif; text-transform: uppercase; letter-spacing: .22em; }
+  .portrait-caption p { margin: .12em 0 .23em; font: 500 clamp(48px,6vw,102px)/1.1 "Cormorant Garamond",Georgia,serif; }
+  .portrait-caption i { color: #e5c881; }
+  body:not(.isi-undangan)::before { left: calc(100% - var(--reading-width)); }
+  body:not(.isi-undangan) main::before { position: absolute; }
+  .isi-undangan .hero .hero-inner { display: block; }
+  .isi-undangan .hero .hero-photo { width: min(210px,28svh); margin: 24px auto; }
+  .isi-undangan .hero #pasangan { font-size: clamp(30px,4.7svh,44px); }
+  .couple-grid,.events,.gift-cards,.gallery-grid { grid-template-columns: minmax(0,1fr); }
+  .gallery-item.wide { grid-column: auto; }
+  .cerita .story-timeline { padding-left: 26px; }
+  .cerita .story-timeline::before { left: 0; }
+  .cerita .story-dot { left: -26px; }
+  .cerita .story-card { width: 100%; text-align: left; }
+  .isi-undangan .bottom-nav { left: auto; right: 8px; transform: none; width: calc(var(--reading-width) - 16px); display: flex; }
+  .isi-undangan .nav-item { min-width: 0; padding-inline: 2px; }
+  .iringan { bottom: 6rem; }
+  .isi-undangan { padding-bottom: 7rem; }
+}
